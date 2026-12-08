@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maria Luné — Web &amp; Product Designer</title>
+  <meta name="description" content="Editorial portfolio of Maria Luné, Web and Product Designer crafting digital experiences, design systems, and brand websites." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="tokens.css" />
+  <link rel="stylesheet" href="base.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="#top" class="brand-mark" aria-label="Maria Luné Home">M</a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#work" class="nav-link">Work</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#expertise" class="nav-link">Expertise</a></li>
+          <li><a href="#process" class="nav-link">Process</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-ornament" aria-hidden="true">
+        <span class="nav-ornament-line"></span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z" />
+        </svg>
+      </div>
+
+      <button id="mobile-menu-toggle" type="button" class="mobile-menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu">
+        Menu
+      </button>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer">
+      <a href="#work" class="nav-link mobile-link">Work</a>
+      <a href="#about" class="nav-link mobile-link">About</a>
+      <a href="#expertise" class="nav-link mobile-link">Expertise</a>
+      <a href="#process" class="nav-link mobile-link">Process</a>
+      <a href="#contact" class="nav-link mobile-link">Contact</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-script">Hello, I'm</p>
+          <h1 class="hero-title">Maria Luné</h1>
+          <p class="hero-role">Web &amp; Product Designer</p>
+          <p class="hero-summary">
+            I craft strategic, calm, and purposeful digital experiences that connect thoughtful brands with their audience.
+          </p>
+          <a href="#work" class="btn-primary">
+            <span>View my work</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="hero-visual">
+          <div class="arch-frame">
+            <div class="arch-frame-inner">
+              <img
+                src="https://images.unsplash.com/photo-1563972566415-fe4a3b33089a?auto=format&fit=crop&w=900&q=80"
+                alt="Portrait of Maria Luné, Web and Product Designer"
+              />
+            </div>
+            <div class="seal-badge" aria-hidden="true">
+              <span>Design thinking makes ideas real</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Olive-Sage Capability Band -->
+      <div id="expertise" class="sage-band">
+        <div class="container capability-grid">
+          <div class="capability-item">
+            <svg class="capability-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5z" />
+            </svg>
+            <div>
+              <p class="capability-title">Brand Identity</p>
+              <p class="capability-sub">Visual systems &amp; art direction</p>
+            </div>
+          </div>
+
+          <div class="capability-item">
+            <svg class="capability-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <rect x="4" y="4" width="16" height="16" rx="2" />
+              <path d="M4 10h16M10 10v10" />
+            </svg>
+            <div>
+              <p class="capability-title">UI &amp; Product</p>
+              <p class="capability-sub">Web apps &amp; editorial sites</p>
+            </div>
+          </div>
+
+          <div class="capability-item">
+            <svg class="capability-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <circle cx="12" cy="12" r="8" />
+              <circle cx="12" cy="12" r="3" />
+            </svg>
+            <div>
+              <p class="capability-title">Design Systems</p>
+              <p class="capability-sub">Scalable Figma libraries</p>
+            </div>
+          </div>
+
+          <div class="capability-item">
+            <svg class="capability-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 9l-4 3 4 3m8-6l4 3-4 3m-5 2l2-10" />
+            </svg>
+            <div>
+              <p class="capability-title">No-Code Build</p>
+              <p class="capability-sub">Webflow &amp; Framer delivery</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Projects -->
+    <section id="work" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="hero-role">Selected</p>
+            <h2 class="section-heading">Projects</h2>
+          </div>
+          <a href="#contact" class="text-action-link">
+            <span>Request full archive</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6" />
+            </svg>
+          </a>
+        </div>
+
+        <div id="selected-projects-grid" class="projects-grid">
+          <!-- Rendered by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Tools & About Me -->
+    <section id="about" class="section-block">
+      <div class="container about-tools-grid">
+        <div>
+          <h2 class="sub-heading">Tools &amp; Technologies</h2>
+          <div class="tools-grid">
+            <div class="tool-item">
+              <span class="tool-circle">Fg</span>
+              <span class="tool-name">Figma</span>
+            </div>
+            <div class="tool-item">
+              <span class="tool-circle">Xd</span>
+              <span class="tool-name">Adobe XD</span>
+            </div>
+            <div class="tool-item">
+              <span class="tool-circle">Ps</span>
+              <span class="tool-name">Photoshop</span>
+            </div>
+            <div class="tool-item">
+              <span class="tool-circle">Ai</span>
+              <span class="tool-name">Illustrator</span>
+            </div>
+            <div class="tool-item">
+              <span class="tool-circle">Wf</span>
+              <span class="tool-name">Webflow</span>
+            </div>
+            <div class="tool-item">
+              <span class="tool-circle">Fr</span>
+              <span class="tool-name">Framer</span>
+            </div>
+            <div class="tool-item">
+              <span class="tool-circle">Nt</span>
+              <span class="tool-name">Notion</span>
+            </div>
+            <div class="tool-item">
+              <span class="tool-circle">Mr</span>
+              <span class="tool-name">Miro</span>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="sub-heading">About Me</h2>
+          <p class="about-copy">
+            I'm a web and product designer with a passion for calm aesthetics, thoughtful user flows, and purposeful typography. I partner with founders and studios to craft digital products that feel refined and perform effortlessly.
+          </p>
+          <p class="about-signature">Maria Luné</p>
+        </div>
+
+        <div>
+          <div class="still-life-arch">
+            <img
+              src="https://images.unsplash.com/photo-1784638889238-feb6277ca95f?auto=format&fit=crop&w=700&q=80"
+              alt="Minimalist studio interior with natural light"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5-Step Design Process -->
+    <section id="process" class="process-section">
+      <div class="container">
+        <h2 class="sub-heading process-heading">My Design Process</h2>
+
+        <div class="process-grid">
+          <div class="process-step">
+            <span class="process-step-num">01</span>
+            <div class="process-icon-circle" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <circle cx="11" cy="11" r="7" />
+                <path d="M20 20l-3.5-3.5" />
+              </svg>
+            </div>
+            <h3 class="process-title">Discover</h3>
+            <p class="process-desc">Research, user interviews, and aligning on core business goals.</p>
+          </div>
+
+          <div class="process-step">
+            <span class="process-step-num">02</span>
+            <div class="process-icon-circle" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M9 18h6M10 21h4M12 3a6 6 0 00-4 10.5V16h8v-2.5A6 6 0 0012 3z" />
+              </svg>
+            </div>
+            <h3 class="process-title">Define</h3>
+            <p class="process-desc">Information architecture, user journeys, and product scope.</p>
+          </div>
+
+          <div class="process-step">
+            <span class="process-step-num">03</span>
+            <div class="process-icon-circle" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M12 19l7-7 3 3-7 7-4 1 1-4zM18 13l-1.5-7.5L2 2l3.5 14.5L13 18" />
+              </svg>
+            </div>
+            <h3 class="process-title">Design</h3>
+            <p class="process-desc">Wireframes, visual direction, typography, and UI systems.</p>
+          </div>
+
+          <div class="process-step">
+            <span class="process-step-num">04</span>
+            <div class="process-icon-circle" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <rect x="3" y="4" width="18" height="13" rx="2" />
+                <path d="M8 21h8M12 17v4" />
+              </svg>
+            </div>
+            <h3 class="process-title">Develop</h3>
+            <p class="process-desc">Interactive prototypes, Webflow builds, and developer handoff.</p>
+          </div>
+
+          <div class="process-step">
+            <span class="process-step-num">05</span>
+            <div class="process-icon-circle" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M5 12l5 5L20 7" />
+              </svg>
+            </div>
+            <h3 class="process-title">Deliver</h3>
+            <p class="process-desc">Usability review, polish, and confident production launch.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing Olive-Sage Band -->
+    <section id="contact" class="closing-sage-band">
+      <div class="container closing-grid">
+        <div class="philosophy-box">
+          <p class="philosophy-quote">
+            “Good design removes noise until only clarity, warmth, and purpose remain.”
+          </p>
+          <p class="philosophy-author">Studio Principle, Barcelona</p>
+        </div>
+
+        <div class="cta-box">
+          <div class="cta-mail-circle" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <path d="M3 7l9 6 9-6" />
+            </svg>
+          </div>
+          <div>
+            <h2 class="cta-heading">Let's create something amazing</h2>
+            <p class="cta-copy">Have a product or brand in mind? Let's discuss your next release.</p>
+            <button id="copy-email-cta" type="button" data-email="hello@marialune.example" class="btn-ivory">
+              <span id="copy-email-text">Get in touch</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <span class="brand-mark">M</span>
+        <p class="footer-tagline">Designing digital experiences that leave a lasting impression.</p>
+      </div>
+
+      <div class="footer-contacts">
+        <a href="mailto:hello@marialune.example">hello@marialune.example</a>
+        <span>Barcelona, Spain</span>
+      </div>
+
+      <div class="footer-socials" aria-label="Social Links">
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="LinkedIn">in</a>
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="Instagram">ig</a>
+        <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="Pinterest">pi</a>
+        <a href="https://dribbble.com" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="Dribbble">dr</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>&copy; 2026 Maria Luné. Photos via Unsplash.</span>
+        <span>Editorial Portfolio Template</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div id="project-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p id="modal-category" class="hero-role"></p>
+          <h3 id="modal-title" class="section-heading"></h3>
+        </div>
+        <button id="modal-close" type="button" class="modal-close" aria-label="Close modal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <p id="modal-overview" class="modal-body-text"></p>
+      <ul id="modal-deliverables" class="modal-list"></ul>
+
+      <a id="modal-live-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary">
+        <span>View live showcase</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6" />
+        </svg>
+      </a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,204 @@
+/* hallmark: v2.0.0 · genre: modern-minimal · theme: linkedin-corporate (by request) · signature: overlapping avatar profile header + 70/30 LinkedIn card feed */
+/* critique: tokenized LinkedIn UI palette (#F4F2EE, #FFFFFF, #E0DFDC, #0A66C2, #191919, #666666), removed transition:all, avoided middle-dot strings and glued arrows */
+
+:root {
+  --bg-page: #f4f2ee;
+  --bg-card: #ffffff;
+  --bg-card-subtle: #f9fafb;
+  --bg-banner-start: #1e3a5f;
+  --bg-banner-end: #0a66c2;
+  --bg-backdrop: rgba(25, 25, 25, 0.65);
+
+  --border-card: #e0dfdc;
+  --border-subtle: #ebeae7;
+
+  --linkedin-blue: #0a66c2;
+  --linkedin-blue-hover: #004182;
+  --linkedin-blue-soft: #ebf3fa;
+
+  --ink-primary: #191919;
+  --ink-secondary: #666666;
+  --ink-on-blue: #ffffff;
+
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --ease-ui: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: clip;
+  background-color: var(--bg-page);
+  color: var(--ink-primary);
+  font-family: var(--font-body);
+}
+
+h1,
+h2 {
+  overflow-wrap: break-word;
+  min-width: 0;
+}
+
+:focus-visible {
+  outline: 2px solid var(--linkedin-blue);
+  outline-offset: 2px;
+}
+
+.li-navbar {
+  background-color: var(--bg-card);
+  border-bottom: 1px solid var(--border-card);
+}
+
+.li-container {
+  width: 100%;
+  max-width: 70.5rem;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+.li-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: 0.75rem;
+}
+
+.li-cover-banner {
+  position: relative;
+  z-index: 0;
+  height: 200px;
+  overflow: hidden;
+  background: linear-gradient(120deg, var(--bg-banner-start) 0%, var(--bg-banner-end) 100%);
+}
+
+.li-cover-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.li-cover-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, rgba(30, 58, 95, 0.55) 0%, rgba(10, 102, 194, 0.35) 100%);
+}
+
+.li-avatar-wrap {
+  position: relative;
+  z-index: 10;
+  width: 140px;
+  height: 140px;
+  margin-top: -76px;
+  border-radius: 9999px;
+  border: 4px solid var(--bg-card);
+  overflow: hidden;
+  background-color: var(--bg-card);
+}
+
+.li-opentowork {
+  background-color: var(--linkedin-blue-soft);
+  border-radius: 0.5rem;
+}
+
+.li-btn-primary {
+  background-color: var(--linkedin-blue);
+  color: var(--ink-on-blue);
+  transition: background-color 0.18s var(--ease-ui);
+}
+
+.li-btn-primary:hover {
+  background-color: var(--linkedin-blue-hover);
+}
+
+.li-btn-outline {
+  border: 1px solid var(--linkedin-blue);
+  color: var(--linkedin-blue);
+  background-color: transparent;
+  transition: background-color 0.18s var(--ease-ui), border-color 0.18s var(--ease-ui);
+}
+
+.li-btn-outline:hover {
+  background-color: var(--linkedin-blue-soft);
+  border-color: var(--linkedin-blue-hover);
+}
+
+.li-divider-list > * + * {
+  border-top: 1px solid var(--border-subtle);
+  padding-top: 1rem;
+  margin-top: 1rem;
+}
+
+.li-project-card {
+  border: 1px solid var(--border-card);
+  border-radius: 0.75rem;
+  background-color: var(--bg-card);
+  transition: transform 0.2s var(--ease-ui), border-color 0.2s var(--ease-ui);
+}
+
+.li-project-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--linkedin-blue);
+}
+
+.ink-primary { color: var(--ink-primary); }
+.ink-secondary { color: var(--ink-secondary); }
+.ink-blue { color: var(--linkedin-blue); }
+.border-card { border-color: var(--border-card); }
+.bg-subtle { background-color: var(--bg-card-subtle); }
+
+/* Modal */
+#project-modal .modal-backdrop-layer {
+  background-color: var(--bg-backdrop);
+}
+
+#project-modal .modal-panel {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-card);
+  color: var(--ink-primary);
+}
+
+#project-modal.modal-open {
+  display: flex;
+}
+
+#project-modal.modal-open .modal-panel {
+  animation: modalFadeIn 0.2s var(--ease-ui) forwards;
+}
+
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Toast Notification */
+.li-toast {
+  background-color: var(--ink-primary);
+  color: var(--ink-on-blue);
+  opacity: 0;
+  transform: translateY(12px);
+  pointer-events: none;
+  transition: opacity 0.2s var(--ease-ui), transform 0.2s var(--ease-ui);
+}
+
+.li-toast.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

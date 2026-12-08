@@ -1,0 +1,36 @@
+:root {
+  /* Surfaces */
+  --bg-ivory: #f4efe8;
+  --bg-ivory-soft: #ebe4da;
+  --bg-ivory-card: #f9f6f1;
+  --bg-sage: #6f7769;
+  --bg-sage-deep: #394033;
+  --bg-sage-dark: #252a21;
+
+  /* Ink */
+  --ink-primary: #252a21;
+  --ink-secondary: #52584d;
+  --ink-on-sage: #f4efe8;
+  --ink-on-sage-muted: #dfe3da;
+
+  /* Accents & Borders */
+  --accent-gold: #b09158;
+  --accent-gold-soft: rgba(176, 145, 88, 0.35);
+  --border-subtle: rgba(37, 42, 33, 0.14);
+  --border-on-sage: rgba(244, 239, 232, 0.28);
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-script: 'Alex Brush', cursive;
+
+  /* Layout & Radii */
+  --container-max: 1200px;
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-pill: 9999px;
+  --radius-arch: 9999px 9999px 0 0;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}

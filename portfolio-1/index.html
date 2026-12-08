@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raka Pratama | Junior Data Analyst — Profil Portofolio</title>
+  <meta name="description" content="Portofolio Junior Data Analyst Raka Pratama dalam tata letak profil LinkedIn: studi kasus SQL, Python, Tableau, Power BI, dan Excel." />
+
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="font-sans antialiased">
+
+  <!-- 1. Top Navbar (Sticky, White, #E0DFDC border) -->
+  <header class="li-navbar sticky top-0 z-40">
+    <div class="li-container flex items-center justify-between py-3 gap-4">
+      <a href="../index.html" class="inline-flex items-center gap-2 text-sm font-semibold ink-secondary hover:text-[#0A66C2] transition-colors">
+        <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18" />
+        </svg>
+        <span>Kembali ke Direktori</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium ink-secondary" aria-label="Navigasi Profil">
+        <a href="#tentang" class="hover:text-[#0A66C2] transition-colors">Tentang</a>
+        <a href="#unggulan" class="hover:text-[#0A66C2] transition-colors">Proyek Unggulan</a>
+        <a href="#pengalaman" class="hover:text-[#0A66C2] transition-colors">Pengalaman</a>
+        <a href="#keahlian" class="hover:text-[#0A66C2] transition-colors">Keahlian</a>
+      </nav>
+
+      <button id="mobile-menu-btn" type="button" aria-label="Buka menu navigasi" aria-expanded="false" class="md:hidden inline-flex items-center justify-center rounded-md border border-card px-2.5 py-1.5 text-xs font-semibold ink-primary">
+        Menu
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden border-t border-card bg-white px-4 py-3">
+      <nav class="flex flex-col gap-2 text-sm font-medium ink-secondary" aria-label="Navigasi Mobile">
+        <a href="#tentang" class="mobile-nav-link py-1 hover:text-[#0A66C2]">Tentang</a>
+        <a href="#unggulan" class="mobile-nav-link py-1 hover:text-[#0A66C2]">Proyek Unggulan</a>
+        <a href="#pengalaman" class="mobile-nav-link py-1 hover:text-[#0A66C2]">Pengalaman</a>
+        <a href="#keahlian" class="mobile-nav-link py-1 hover:text-[#0A66C2]">Keahlian</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="li-container py-6 space-y-4">
+
+    <!-- 2. Profile Header Card (Full Width) -->
+    <section class="li-card overflow-hidden">
+      <!-- Cover Banner (~200px, Unsplash Workspace) -->
+      <div class="li-cover-banner">
+        <img
+          src="https://images.unsplash.com/photo-1695429994385-fab50c7744b3?auto=format&fit=crop&w=1400&q=80"
+          alt="Latar belakang meja kerja analisis data"
+        />
+        <div class="li-cover-overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="px-6 pb-6">
+        <!-- Overlapping Circular Profile Photo (~140px, 4px white border) -->
+        <div class="li-avatar-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1600486913747-55e5470d6f40?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+            alt="Foto profil Raka Pratama"
+            class="h-full w-full object-cover object-top"
+          />
+        </div>
+
+        <div class="mt-4 flex flex-col lg:flex-row lg:items-start justify-between gap-4">
+          <div class="min-w-0">
+            <h1 class="text-2xl sm:text-3xl font-bold ink-primary leading-tight">Raka Pratama</h1>
+            <p class="mt-1 text-base ink-primary">
+              Junior Data Analyst | SQL, Python, Tableau, Excel
+            </p>
+            <div class="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm ink-secondary">
+              <span>Jakarta, Indonesia</span>
+              <a href="#contact-card" class="font-semibold ink-blue hover:underline">Informasi Kontak</a>
+            </div>
+          </div>
+
+          <div class="hidden sm:flex items-center gap-3 text-sm ink-secondary">
+            <span class="inline-flex h-8 w-8 items-center justify-center rounded border border-card bg-subtle font-mono text-xs font-bold ink-primary">UI</span>
+            <span class="font-medium ink-primary">S1 Statistika</span>
+          </div>
+        </div>
+
+        <!-- Capsule Action Buttons -->
+        <div class="mt-5 flex flex-wrap items-center gap-3">
+          <a href="#contact-card" class="li-btn-primary inline-flex items-center gap-2 rounded-full px-5 py-2 text-sm font-semibold">
+            <span>Hubungi Saya</span>
+          </a>
+          <button id="download-cv-btn" type="button" class="li-btn-outline inline-flex items-center gap-2 rounded-full px-5 py-2 text-sm font-semibold">
+            <span>Unduh CV (PDF)</span>
+          </button>
+        </div>
+
+        <!-- #OpenToWork Status Box -->
+        <div class="li-opentowork mt-5 p-3.5 text-sm">
+          <p class="font-semibold ink-primary">#OpenToWork</p>
+          <p class="mt-0.5 ink-secondary">
+            Terbuka untuk bekerja — Posisi Junior Data Analyst, Business Intelligence Analyst
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Two-Column Layout (70% Left / 30% Right) -->
+    <div class="grid grid-cols-1 lg:grid-cols-[minmax(0,7fr)_minmax(0,3fr)] gap-4 items-start">
+
+      <!-- LEFT COLUMN (Main) -->
+      <div class="space-y-4 min-w-0">
+
+        <!-- Tentang (About) -->
+        <section id="tentang" class="li-card p-6">
+          <h2 class="text-xl font-bold ink-primary mb-3">Tentang</h2>
+          <p class="text-sm sm:text-base ink-primary leading-relaxed">
+            Lulusan Statistika yang berfokus pada pengolahan data, pemodelan query SQL, analisis eksploratif dengan Python, serta perancangan dashboard interaktif di Tableau dan Power BI. Terbiasa menerjemahkan dataset kompleks menjadi temuan bisnis yang terstruktur dan mudah dipahami oleh tim produk maupun manajemen.
+          </p>
+        </section>
+
+        <!-- Unggulan (Featured — 4 Data Analyst Projects in 2x2 Grid) -->
+        <section id="unggulan" class="li-card p-6">
+          <div class="mb-4">
+            <h2 class="text-xl font-bold ink-primary">Unggulan</h2>
+            <p class="text-sm ink-secondary mt-0.5">4 studi kasus analisis data pilihan — klik untuk melihat detail metodologi dan insight.</p>
+          </div>
+
+          <div id="projects-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <!-- Populated by script.js -->
+          </div>
+        </section>
+
+        <!-- Pengalaman (Experience) -->
+        <section id="pengalaman" class="li-card p-6">
+          <h2 class="text-xl font-bold ink-primary mb-4">Pengalaman</h2>
+
+          <div class="li-divider-list">
+            <article class="flex items-start gap-4">
+              <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-md border border-card bg-subtle font-mono text-xs font-bold ink-blue" aria-hidden="true">
+                DA
+              </div>
+              <div class="min-w-0">
+                <h3 class="text-base font-bold ink-primary">Data Analyst Intern</h3>
+                <p class="text-sm ink-primary">PT Niaga Digital Nusantara</p>
+                <p class="font-mono text-xs ink-secondary mt-0.5">Jan 2025 – Sekarang (Jakarta, Indonesia)</p>
+                <p class="mt-2 text-sm ink-primary leading-relaxed">
+                  Mengotomatiskan laporan penjualan mingguan menggunakan SQL dan Python, serta merancang dashboard retensi pelanggan di Power BI untuk tim pertumbuhan bisnis.
+                </p>
+              </div>
+            </article>
+
+            <article class="flex items-start gap-4">
+              <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-md border border-card bg-subtle font-mono text-xs font-bold ink-primary" aria-hidden="true">
+                BI
+              </div>
+              <div class="min-w-0">
+                <h3 class="text-base font-bold ink-primary">Freelance BI &amp; Spreadsheet Specialist</h3>
+                <p class="text-sm ink-primary">Proyek UMKM &amp; Ritel</p>
+                <p class="font-mono text-xs ink-secondary mt-0.5">Jun 2024 – Des 2024</p>
+                <p class="mt-2 text-sm ink-primary leading-relaxed">
+                  Membantu pemilik usaha ritel menyusun sistem pelacakan stok, margin produk, dan evaluasi kampanye menggunakan Excel Power Query dan Looker Studio.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Lisensi & Sertifikasi -->
+        <section id="sertifikasi" class="li-card p-6">
+          <h2 class="text-xl font-bold ink-primary mb-4">Lisensi &amp; sertifikasi</h2>
+
+          <div class="li-divider-list">
+            <div class="flex items-start gap-4">
+              <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-md border border-card bg-subtle font-mono text-xs font-bold ink-blue" aria-hidden="true">
+                G
+              </div>
+              <div>
+                <h3 class="text-sm font-bold ink-primary">Google Data Analytics Professional Certificate</h3>
+                <p class="text-sm ink-secondary">Coursera</p>
+                <p class="font-mono text-xs ink-secondary mt-0.5">Diterbitkan 2025</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-md border border-card bg-subtle font-mono text-xs font-bold ink-primary" aria-hidden="true">
+                BI
+              </div>
+              <div>
+                <h3 class="text-sm font-bold ink-primary">Microsoft Power BI Data Analyst (PL-300 Prep)</h3>
+                <p class="text-sm ink-secondary">Microsoft Learn</p>
+                <p class="font-mono text-xs ink-secondary mt-0.5">Diterbitkan 2025</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-md border border-card bg-subtle font-mono text-xs font-bold ink-primary" aria-hidden="true">
+                DC
+              </div>
+              <div>
+                <h3 class="text-sm font-bold ink-primary">Belajar Analisis Data dengan Python</h3>
+                <p class="text-sm ink-secondary">Dicoding Indonesia</p>
+                <p class="font-mono text-xs ink-secondary mt-0.5">Diterbitkan 2024</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Keahlian (Skills) -->
+        <section id="keahlian" class="li-card p-6">
+          <h2 class="text-xl font-bold ink-primary mb-4">Keahlian</h2>
+
+          <ul class="li-divider-list text-sm">
+            <li>
+              <p class="font-bold ink-primary">SQL (PostgreSQL &amp; BigQuery)</p>
+              <p class="ink-secondary mt-0.5">CTEs, Window Functions, Joins, Aggregations, Query Optimization</p>
+            </li>
+            <li>
+              <p class="font-bold ink-primary">Python (Pandas, NumPy, SciPy)</p>
+              <p class="ink-secondary mt-0.5">Data Cleaning, Exploratory Data Analysis, Hypothesis Testing, Forecasting</p>
+            </li>
+            <li>
+              <p class="font-bold ink-primary">Tableau</p>
+              <p class="ink-secondary mt-0.5">Calculated Fields, Interactive Dashboards, Cohort &amp; Funnel Charts</p>
+            </li>
+            <li>
+              <p class="font-bold ink-primary">Power BI</p>
+              <p class="ink-secondary mt-0.5">Star Schema Data Modeling, DAX Measures, Executive Reporting</p>
+            </li>
+            <li>
+              <p class="font-bold ink-primary">Microsoft Excel</p>
+              <p class="ink-secondary mt-0.5">Power Query, Pivot Tables, XLOOKUP, Dynamic Arrays</p>
+            </li>
+            <li>
+              <p class="font-bold ink-primary">Data Storytelling</p>
+              <p class="ink-secondary mt-0.5">Menyusun ringkasan eksekutif dan rekomendasi bisnis berbasis temuan data</p>
+            </li>
+          </ul>
+        </section>
+
+      </div>
+
+      <!-- RIGHT COLUMN (Sidebar 30%) -->
+      <aside class="space-y-4 min-w-0">
+
+        <!-- Informasi Kontak & Portofolio -->
+        <section id="contact-card" class="li-card p-5">
+          <h2 class="text-base font-bold ink-primary mb-4">Informasi Kontak &amp; Portofolio</h2>
+
+          <div class="space-y-3.5 text-sm">
+            <div class="pb-3 border-b border-card">
+              <span class="block text-xs ink-secondary">Email</span>
+              <p class="font-mono text-xs sm:text-sm ink-primary break-all mt-0.5">raka.pratama@analytics-demo.example</p>
+              <button id="copy-email-btn" type="button" data-email="raka.pratama@analytics-demo.example" class="mt-2 li-btn-outline inline-flex items-center gap-1.5 rounded-full px-3.5 py-1 text-xs font-semibold">
+                <span id="copy-email-label">Salin Email</span>
+              </button>
+            </div>
+
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="block hover:underline ink-blue font-medium">
+              LinkedIn Profile
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="block hover:underline ink-blue font-medium">
+              GitHub Repositories
+            </a>
+            <a href="https://kaggle.com" target="_blank" rel="noopener noreferrer" class="block hover:underline ink-blue font-medium">
+              Kaggle Notebooks
+            </a>
+            <a href="https://public.tableau.com" target="_blank" rel="noopener noreferrer" class="block hover:underline ink-blue font-medium">
+              Tableau Public
+            </a>
+          </div>
+        </section>
+
+        <!-- Bahasa -->
+        <section class="li-card p-5">
+          <h2 class="text-base font-bold ink-primary mb-3">Bahasa</h2>
+          <div class="li-divider-list text-sm">
+            <div>
+              <p class="font-semibold ink-primary">Bahasa Indonesia</p>
+              <p class="text-xs ink-secondary">Fasih (Penutur asli)</p>
+            </div>
+            <div>
+              <p class="font-semibold ink-primary">Bahasa Inggris</p>
+              <p class="text-xs ink-secondary">Profesional (Lisan &amp; Tulisan)</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Profil Rekan Lainnya -->
+        <section class="li-card p-5">
+          <h2 class="text-base font-bold ink-primary mb-4">Orang lain juga melihat</h2>
+
+          <div class="flex items-start gap-3">
+            <div class="h-12 w-12 shrink-0 overflow-hidden rounded-full border border-card">
+              <img
+                src="https://images.unsplash.com/photo-1563972566415-fe4a3b33089a?auto=format&fit=crop&w=900&q=80"
+                alt="Foto profil Maria Luné"
+                class="h-full w-full object-cover object-top"
+              />
+            </div>
+            <div class="min-w-0">
+              <h3 class="text-sm font-bold ink-primary">Maria Luné</h3>
+              <p class="text-xs ink-secondary leading-snug mt-0.5">
+                Web &amp; Product Designer — UI/UX &amp; Design Systems
+              </p>
+              <a href="../portfolio-2/index.html" class="mt-3 li-btn-outline inline-flex items-center gap-1.5 rounded-full px-4 py-1 text-xs font-semibold">
+                <span>Lihat Profil</span>
+              </a>
+            </div>
+          </div>
+        </section>
+
+      </aside>
+    </div>
+
+    <!-- 4. Minimalist LinkedIn-Style Footer -->
+    <footer class="pt-6 pb-8 text-center text-xs ink-secondary">
+      <p>&copy; 2026 Raka Pratama. Photos via Unsplash.</p>
+    </footer>
+  </main>
+
+  <!-- Pop-Up Modal Studi Kasus Proyek -->
+  <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div id="modal-backdrop" class="modal-backdrop-layer fixed inset-0"></div>
+
+    <div class="modal-panel relative z-10 w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-xl p-6 sm:p-7 shadow-xl">
+      <div class="flex items-start justify-between gap-4 border-b border-card pb-4 mb-5">
+        <div>
+          <span id="modal-category" class="text-xs font-semibold ink-blue"></span>
+          <h3 id="modal-title" class="mt-1 text-xl font-bold ink-primary"></h3>
+        </div>
+        <button id="modal-close-btn" type="button" aria-label="Tutup modal" class="rounded-full p-1.5 ink-secondary hover:bg-subtle">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="li-opentowork px-4 py-3 mb-5 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <span class="block text-xs ink-secondary">Hasil &amp; Metrik Utama</span>
+          <span id="modal-metric" class="font-mono text-base font-bold ink-primary"></span>
+        </div>
+        <div id="modal-tools" class="flex flex-wrap gap-1.5"></div>
+      </div>
+
+      <div class="space-y-4 text-sm leading-relaxed ink-primary">
+        <div>
+          <h4 class="font-bold mb-1">Latar Belakang Masalah</h4>
+          <p id="modal-problem" class="ink-secondary"></p>
+        </div>
+        <div>
+          <h4 class="font-bold mb-1">Metodologi Analisis</h4>
+          <p id="modal-methodology" class="ink-secondary"></p>
+        </div>
+        <div>
+          <h4 class="font-bold mb-1">Key Insights &amp; Dampak Bisnis</h4>
+          <ul id="modal-insights" class="list-disc pl-5 space-y-1 ink-secondary"></ul>
+        </div>
+      </div>
+
+      <div class="mt-6 flex flex-wrap items-center gap-3 border-t border-card pt-4">
+        <a id="modal-github-link" href="#" target="_blank" rel="noopener noreferrer" class="li-btn-outline inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs font-semibold">
+          <span>Lihat Kode di GitHub</span>
+        </a>
+        <a id="modal-dashboard-link" href="#" target="_blank" rel="noopener noreferrer" class="li-btn-primary inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs font-semibold">
+          <span>Buka Live Dashboard</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast-notice" role="status" aria-live="polite" class="li-toast fixed bottom-5 right-5 z-50 rounded-lg px-4 py-2.5 text-xs font-medium shadow-lg">
+    Email berhasil disalin ke clipboard.
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
