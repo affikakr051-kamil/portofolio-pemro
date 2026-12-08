@@ -139,7 +139,8 @@
     .editor-active [contenteditable="true"]:hover { outline: 1.5px dashed #2563eb; outline-offset: 2px; cursor: text; }
     .editor-active [contenteditable="true"]:focus { outline: 2px solid #2563eb; outline-offset: 2px; background: rgba(37,99,235,0.07); border-radius: 3px; }
     .editor-active img:hover { outline: 2px dashed #2563eb; outline-offset: 2px; cursor: pointer; }
-    .editor-bar { position: fixed; bottom: 16px; left: 16px; z-index: 9999; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 4px; border-radius: 9999px; background: rgba(15,23,42,0.75); color: #f8fafc; font: 500 12px/1.2 Inter, system-ui, sans-serif; border: 1px solid rgba(255,255,255,0.16); backdrop-filter: blur(6px); opacity: 0.32; transition: opacity 0.18s ease; touch-action: none; cursor: grab; }
+    .editor-bar { position: fixed; bottom: 16px; left: 16px; z-index: 9999; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 4px; border-radius: 9999px; background: rgba(15,23,42,0.75); color: #f8fafc; font: 500 12px/1.2 Inter, system-ui, sans-serif; border: 1px solid rgba(255,255,255,0.16); backdrop-filter: blur(6px); opacity: 0.32; transition: opacity 0.18s ease; touch-action: none; user-select: none; -webkit-user-select: none; cursor: grab; }
+    .editor-btn-main svg { pointer-events: none; }
     .editor-bar:hover, .editor-bar.is-editing { opacity: 0.95; }
     .editor-bar.is-dragging { cursor: grabbing; opacity: 0.95; }
     .editor-bar button { cursor: pointer; border: 0; border-radius: 9999px; font: 600 12px/1 Inter, system-ui, sans-serif; }
