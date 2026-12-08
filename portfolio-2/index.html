@@ -348,8 +348,8 @@
     <div class="modal-dialog">
       <div class="modal-header">
         <div>
-          <p id="modal-category" class="hero-role"></p>
-          <h3 id="modal-title" class="section-heading"></h3>
+          <p id="modal-category" data-modal-field="category" class="hero-role"></p>
+          <h3 id="modal-title" data-modal-field="title" class="section-heading"></h3>
         </div>
         <button id="modal-close" type="button" class="modal-close" aria-label="Close modal">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
@@ -358,10 +358,10 @@
         </button>
       </div>
 
-      <p id="modal-overview" class="modal-body-text"></p>
-      <ul id="modal-deliverables" class="modal-list"></ul>
+      <p id="modal-overview" data-modal-field="overview" class="modal-body-text"></p>
+      <ul id="modal-deliverables" data-modal-field="deliverables" class="modal-list"></ul>
 
-      <a id="modal-live-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary">
+      <a id="modal-live-link" data-modal-field="liveUrl" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary">
         <span>View live showcase</span>
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
           <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6" />
@@ -371,5 +371,6 @@
   </div>
 
   <script src="script.js"></script>
+  <script src="../editor.js"></script>
 </body>
 </html>

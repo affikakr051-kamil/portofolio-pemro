@@ -1,4 +1,10 @@
-const projects = [
+const PROJECTS_KEY = "portfolio-ui-projects:" + location.pathname.replace(/index\.html$/, "");
+const projects = (() => {
+  try {
+    const saved = JSON.parse(localStorage.getItem(PROJECTS_KEY) || "null");
+    if (Array.isArray(saved) && saved.length) return saved;
+  } catch {}
+  return [
   {
     id: "ecommerce-rfm-churn",
     category: "E-Commerce, Retention Analytics",
@@ -84,6 +90,16 @@ const projects = [
     dashboardUrl: "https://public.tableau.com"
   }
 ];
+})();
+
+let activeProjectId = null;
+window.__portfolioStore = {
+  storageKey: PROJECTS_KEY,
+  data: projects,
+  getActiveId: () => activeProjectId,
+  save: () => localStorage.setItem(PROJECTS_KEY, JSON.stringify(projects)),
+  render: () => renderProjects()
+};
 
 const projectsGrid = document.getElementById("projects-grid");
 const modal = document.getElementById("project-modal");
@@ -101,13 +117,13 @@ function renderProjects() {
           <div class="rounded-lg bg-subtle border border-card p-3 mb-3">
             ${project.chartSvg}
           </div>
-          <span class="text-xs font-medium ink-blue">${project.category}</span>
-          <h3 class="mt-1 text-base font-bold ink-primary leading-snug">${project.title}</h3>
-          <p class="mt-1.5 text-xs sm:text-sm ink-secondary leading-relaxed">${project.summary}</p>
+          <span data-project-id="${project.id}" data-project-field="category" class="text-xs font-medium ink-blue">${project.category}</span>
+          <h3 data-project-id="${project.id}" data-project-field="title" class="mt-1 text-base font-bold ink-primary leading-snug">${project.title}</h3>
+          <p data-project-id="${project.id}" data-project-field="summary" class="mt-1.5 text-xs sm:text-sm ink-secondary leading-relaxed">${project.summary}</p>
         </div>
 
         <div>
-          <div class="flex flex-wrap gap-1.5 mb-3">
+          <div data-project-id="${project.id}" data-project-field="tools" class="flex flex-wrap gap-1.5 mb-3">
             ${project.tools
               .map(
                 (tool) =>
@@ -132,11 +148,13 @@ function renderProjects() {
   document.querySelectorAll(".open-project-btn").forEach((btn) => {
     btn.addEventListener("click", () => openProjectModal(btn.dataset.projectId));
   });
+  window.__refreshEditor?.();
 }
 
 function openProjectModal(projectId) {
   const project = projects.find((item) => item.id === projectId);
   if (!project || !modal) return;
+  activeProjectId = projectId;
 
   document.getElementById("modal-category").textContent = project.category;
   document.getElementById("modal-title").textContent = project.title;
@@ -158,6 +176,7 @@ function openProjectModal(projectId) {
   modal.classList.remove("hidden");
   modal.classList.add("modal-open");
   document.body.style.overflow = "hidden";
+  window.__refreshEditor?.();
 }
 
 function closeProjectModal() {

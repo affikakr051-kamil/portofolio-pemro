@@ -1,4 +1,10 @@
-const selectedProjects = [
+const PROJECTS_KEY = "portfolio-ui-projects:" + location.pathname.replace(/index\.html$/, "");
+const selectedProjects = (() => {
+  try {
+    const saved = JSON.parse(localStorage.getItem(PROJECTS_KEY) || "null");
+    if (Array.isArray(saved) && saved.length) return saved;
+  } catch {}
+  return [
   {
     id: "aurelia-skincare",
     title: "Aurelia Skincare",
@@ -45,6 +51,16 @@ const selectedProjects = [
     liveUrl: "https://dribbble.com"
   }
 ];
+})();
+
+let activeProjectId = null;
+window.__portfolioStore = {
+  storageKey: PROJECTS_KEY,
+  data: selectedProjects,
+  getActiveId: () => activeProjectId,
+  save: () => localStorage.setItem(PROJECTS_KEY, JSON.stringify(selectedProjects)),
+  render: () => renderSelectedProjects()
+};
 
 const projectsGrid = document.getElementById("selected-projects-grid");
 const modal = document.getElementById("project-modal");
@@ -57,11 +73,11 @@ function renderSelectedProjects() {
     .map(
       (project) => `
       <button type="button" class="project-card" data-project-id="${project.id}" aria-label="Open ${project.title} case study">
-        <img src="${project.image}" alt="${project.title} showcase" />
+        <img data-project-id="${project.id}" data-project-field="image" src="${project.image}" alt="${project.title} showcase" />
         <div class="project-card-overlay">
           <div>
-            <h3 class="project-card-title">${project.title}</h3>
-            <p class="project-card-type">${project.category}</p>
+            <h3 data-project-id="${project.id}" data-project-field="title" class="project-card-title">${project.title}</h3>
+            <p data-project-id="${project.id}" data-project-field="category" class="project-card-type">${project.category}</p>
           </div>
           <span class="project-card-arrow" aria-hidden="true">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
@@ -77,11 +93,13 @@ function renderSelectedProjects() {
   projectsGrid.querySelectorAll(".project-card").forEach((card) => {
     card.addEventListener("click", () => openModal(card.dataset.projectId));
   });
+  window.__refreshEditor?.();
 }
 
 function openModal(projectId) {
   const project = selectedProjects.find((item) => item.id === projectId);
   if (!project || !modal) return;
+  activeProjectId = projectId;
 
   document.getElementById("modal-category").textContent = project.category;
   document.getElementById("modal-title").textContent = project.title;
@@ -93,6 +111,7 @@ function openModal(projectId) {
 
   modal.classList.add("is-open");
   document.body.style.overflow = "hidden";
+  window.__refreshEditor?.();
 }
 
 function closeModal() {

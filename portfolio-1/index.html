@@ -344,8 +344,8 @@
     <div class="modal-panel relative z-10 w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-xl p-6 sm:p-7 shadow-xl">
       <div class="flex items-start justify-between gap-4 border-b border-card pb-4 mb-5">
         <div>
-          <span id="modal-category" class="text-xs font-semibold ink-blue"></span>
-          <h3 id="modal-title" class="mt-1 text-xl font-bold ink-primary"></h3>
+          <span id="modal-category" data-modal-field="category" class="text-xs font-semibold ink-blue"></span>
+          <h3 id="modal-title" data-modal-field="title" class="mt-1 text-xl font-bold ink-primary"></h3>
         </div>
         <button id="modal-close-btn" type="button" aria-label="Tutup modal" class="rounded-full p-1.5 ink-secondary hover:bg-subtle">
           <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
@@ -357,31 +357,31 @@
       <div class="li-opentowork px-4 py-3 mb-5 flex flex-wrap items-center justify-between gap-3">
         <div>
           <span class="block text-xs ink-secondary">Hasil &amp; Metrik Utama</span>
-          <span id="modal-metric" class="font-mono text-base font-bold ink-primary"></span>
+          <span id="modal-metric" data-modal-field="metric" class="font-mono text-base font-bold ink-primary"></span>
         </div>
-        <div id="modal-tools" class="flex flex-wrap gap-1.5"></div>
+        <div id="modal-tools" data-modal-field="tools" class="flex flex-wrap gap-1.5"></div>
       </div>
 
       <div class="space-y-4 text-sm leading-relaxed ink-primary">
         <div>
           <h4 class="font-bold mb-1">Latar Belakang Masalah</h4>
-          <p id="modal-problem" class="ink-secondary"></p>
+          <p id="modal-problem" data-modal-field="problem" class="ink-secondary"></p>
         </div>
         <div>
           <h4 class="font-bold mb-1">Metodologi Analisis</h4>
-          <p id="modal-methodology" class="ink-secondary"></p>
+          <p id="modal-methodology" data-modal-field="methodology" class="ink-secondary"></p>
         </div>
         <div>
           <h4 class="font-bold mb-1">Key Insights &amp; Dampak Bisnis</h4>
-          <ul id="modal-insights" class="list-disc pl-5 space-y-1 ink-secondary"></ul>
+          <ul id="modal-insights" data-modal-field="insights" class="list-disc pl-5 space-y-1 ink-secondary"></ul>
         </div>
       </div>
 
       <div class="mt-6 flex flex-wrap items-center gap-3 border-t border-card pt-4">
-        <a id="modal-github-link" href="#" target="_blank" rel="noopener noreferrer" class="li-btn-outline inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs font-semibold">
+        <a id="modal-github-link" data-modal-field="githubUrl" href="#" target="_blank" rel="noopener noreferrer" class="li-btn-outline inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs font-semibold">
           <span>Lihat Kode di GitHub</span>
         </a>
-        <a id="modal-dashboard-link" href="#" target="_blank" rel="noopener noreferrer" class="li-btn-primary inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs font-semibold">
+        <a id="modal-dashboard-link" data-modal-field="dashboardUrl" href="#" target="_blank" rel="noopener noreferrer" class="li-btn-primary inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs font-semibold">
           <span>Buka Live Dashboard</span>
         </a>
       </div>
@@ -394,5 +394,6 @@
   </div>
 
   <script src="script.js"></script>
+  <script src="../editor.js"></script>
 </body>
 </html>
