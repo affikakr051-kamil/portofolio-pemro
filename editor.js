@@ -125,8 +125,11 @@
       selectedAttrTarget = null;
       attrPanel.hidden = true;
     }
-    toggleBtn.textContent = active ? "Selesai Edit" : "Edit Konten";
+    bar.classList.toggle("is-editing", active);
+    toggleBtn.title = active ? "Selesai Edit" : "Edit Konten";
+    toggleBtn.setAttribute("aria-label", toggleBtn.title);
     toggleBtn.setAttribute("aria-pressed", String(active));
+    updateResetVisibility();
   }
 
   // Inject minimal styles & floating toolbar
@@ -136,11 +139,14 @@
     .editor-active [contenteditable="true"]:hover { outline: 1.5px dashed #2563eb; outline-offset: 2px; cursor: text; }
     .editor-active [contenteditable="true"]:focus { outline: 2px solid #2563eb; outline-offset: 2px; background: rgba(37,99,235,0.07); border-radius: 3px; }
     .editor-active img:hover { outline: 2px dashed #2563eb; outline-offset: 2px; cursor: pointer; }
-    .editor-bar { position: fixed; bottom: 16px; left: 16px; z-index: 9999; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 8px 12px; border-radius: 9999px; background: #0f172a; color: #f8fafc; font: 500 12px/1.2 Inter, system-ui, sans-serif; box-shadow: 0 10px 25px rgba(0,0,0,0.25); border: 1px solid rgba(255,255,255,0.14); }
-    .editor-bar button { cursor: pointer; border: 0; border-radius: 9999px; padding: 6px 12px; font: 600 12px/1 Inter, system-ui, sans-serif; }
-    .editor-btn-main { background: #2563eb; color: #fff; }
-    .editor-btn-reset { background: #334155; color: #f8fafc; }
-    .editor-attr { display: flex; align-items: center; gap: 6px; padding-left: 6px; border-left: 1px solid rgba(255,255,255,0.2); }
+    .editor-bar { position: fixed; bottom: 16px; left: 16px; z-index: 9999; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 4px; border-radius: 9999px; background: rgba(15,23,42,0.75); color: #f8fafc; font: 500 12px/1.2 Inter, system-ui, sans-serif; border: 1px solid rgba(255,255,255,0.16); backdrop-filter: blur(6px); opacity: 0.32; transition: opacity 0.18s ease; touch-action: none; cursor: grab; }
+    .editor-bar:hover, .editor-bar.is-editing { opacity: 0.95; }
+    .editor-bar.is-dragging { cursor: grabbing; opacity: 0.95; }
+    .editor-bar button { cursor: pointer; border: 0; border-radius: 9999px; font: 600 12px/1 Inter, system-ui, sans-serif; }
+    .editor-btn-main { width: 32px; height: 32px; padding: 0; display: inline-flex; align-items: center; justify-content: center; background: transparent; color: #f8fafc; }
+    .editor-bar.is-editing .editor-btn-main { background: #2563eb; color: #fff; }
+    .editor-btn-reset { background: #334155; color: #f8fafc; padding: 6px 10px; }
+    .editor-attr { display: flex; align-items: center; gap: 6px; padding: 0 6px; border-left: 1px solid rgba(255,255,255,0.2); }
     .editor-attr[hidden] { display: none; }
     .editor-attr input { width: 200px; max-width: 45vw; padding: 4px 8px; border-radius: 6px; border: 1px solid #475569; background: #1e293b; color: #fff; font-size: 12px; }
   `;
@@ -150,7 +156,12 @@
   bar.className = "editor-bar";
   bar.setAttribute("data-editor-ui", "true");
   bar.innerHTML = `
-    <button type="button" class="editor-btn-main" id="editor-toggle-btn" aria-pressed="false">Edit Konten</button>
+    <button type="button" class="editor-btn-main" id="editor-toggle-btn" aria-pressed="false" aria-label="Edit Konten" title="Edit Konten">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M17 3a2.85 2.85 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/>
+        <path d="m15 5 4 4"/>
+      </svg>
+    </button>
     <button type="button" class="editor-btn-reset" id="editor-reset-btn" hidden>Reset</button>
     <div class="editor-attr" id="editor-attr-panel" hidden>
       <span id="editor-attr-label">URL:</span>
@@ -173,10 +184,48 @@
   }
 
   function updateResetVisibility() {
-    resetBtn.hidden = !hasSavedChanges();
+    resetBtn.hidden = !(editMode && hasSavedChanges());
   }
 
-  toggleBtn.addEventListener("click", () => setEditableState(!editMode));
+  let suppressClick = false;
+  bar.addEventListener("pointerdown", (e) => {
+    if (e.target instanceof Element && e.target.closest("input")) return;
+    const rect = bar.getBoundingClientRect();
+    const startX = e.clientX;
+    const startY = e.clientY;
+    const origLeft = rect.left;
+    const origTop = rect.top;
+    let moved = false;
+
+    const onMove = (ev) => {
+      const dx = ev.clientX - startX;
+      const dy = ev.clientY - startY;
+      if (!moved && Math.hypot(dx, dy) < 4) return;
+      moved = true;
+      bar.classList.add("is-dragging");
+      bar.style.bottom = "auto";
+      bar.style.right = "auto";
+      bar.style.left = Math.max(0, Math.min(window.innerWidth - bar.offsetWidth, origLeft + dx)) + "px";
+      bar.style.top = Math.max(0, Math.min(window.innerHeight - bar.offsetHeight, origTop + dy)) + "px";
+    };
+
+    const onUp = () => {
+      window.removeEventListener("pointermove", onMove);
+      window.removeEventListener("pointerup", onUp);
+      bar.classList.remove("is-dragging");
+      if (moved) {
+        suppressClick = true;
+        setTimeout(() => { suppressClick = false; }, 0);
+      }
+    };
+
+    window.addEventListener("pointermove", onMove);
+    window.addEventListener("pointerup", onUp);
+  });
+
+  toggleBtn.addEventListener("click", () => {
+    if (!suppressClick) setEditableState(!editMode);
+  });
 
   resetBtn.addEventListener("click", () => {
     localStorage.removeItem(PAGE_KEY);
