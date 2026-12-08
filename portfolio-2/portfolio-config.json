@@ -1,43 +1,40 @@
 {
   "proyek": [
     {
-      "identifikasi": "aurelia-skincare",
-      "judul": "Aurelia Skincare",
-      "kategori": "E-Commerce Website",
+      "identifikasi": "Soft Skill",
+      "judul": "Kaligrafi",
+      "kategori": "Seni",
       "gambar": "https://scontent-cgk2-1.cdninstagram.com/v/t51.2885-19/463025974_1887844431698473_8218831356201046791_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=GDY3mRspGr4I-LQGAAeTNL_SJw9ybkULAAAB0j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=7HIN3u07ffQQ7kNvwG8YX70&_nc_oc=Adr6HlCWgqymnjljMOlp9_w0OkCP818EDGA4jLApxVK2UjNvi5rqIlSlEF6zewjfxe4&_nc_zt=24&_nc_ht=scontent-cgk2-1.cdninstagram.com&_nc_ss=7bbaf&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQW7tE7KKuqWf9AA23LMY7pTkMeVDxAvyKluXEJ_XfhK3w&oe=6B1DE8E4",
-      "overview": "Editorial e-commerce flagship for a botanical skincare house, balancing calm product storytelling with a friction-free routine builder.",
+      "overview": "Keterampilan tangan yang menuntut kesabaran dan mengasah mata saya terhadap bentuk huruf, irama, dan jarak, sehingga memengaruhi caraku menata tipografi dalam desain digital.",
       "deliverables": [
-        "Art direction and responsive storefront architecture",
-        "Modular Figma design system with editorial typography tokens",
-        "Custom Webflow build with streamlined mobile checkout flow"
+        "Karya tulisan tangan dengan perhatian pada goresan, keseimbangan, dan komposisi",
+        "Kepekaan tipografi yang terbawa ke desain web dan antarmuka produk",
+        "Disiplin dan fokus yang terbentuk lewat latihan rutin yang detail"
       ],
-      "liveUrl": "https://dribbble.com"
     },
     {
-      "identifikasi": "verdant-wellness",
-      "judul": "Verdant Wellness",
-      "kategori": "Mobile App Design",
+      "identifikasi": "Soft skill",
+      "judul": "Master of Ceremonies (MC)",
+      "kategori": "Komukasi",
       "gambar": "https://scontent-cgk2-1.cdninstagram.com/v/t51.2885-19/463025974_1887844431698473_8218831356201046791_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=GDY3mRspGr4I-LQGAAeTNL_SJw9ybkULAAAB0j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=7HIN3u07ffQQ7kNvwG8YX70&_nc_oc=Adr6HlCWgqymnjljMOlp9_w0OkCP818EDGA4jLApxVK2UjNvi5rqIlSlEF6zewjfxe4&_nc_zt=24&_nc_ht=scontent-cgk2-1.cdninstagram.com&_nc_ss=7bbaf&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQW7tE7KKuqWf9AA23LMY7pTkMeVDxAvyKluXEJ_XfhK3w&oe=6B1DE8E4",
-      "overview": "Daily mindfulness and habit-tracking iOS experience crafted to feel unhurried, tactile, and free of notification clutter.",
+      "overview": "Memandu acara secara langsung dengan hangat dan jelas, yang memperkuat caraku menyampaikan ide dan menjaga perhatian audiens.",
       "deliverables": [
-        "End-to-end UX research, user flows, and interactive prototypes",
-        "Dark sage and warm ivory theme tokens for low-eye-strain evening use",
-        "Component handoff and motion specifications for iOS engineering"
+        "Berbicara di depan umum dengan percaya diri",
+        "Berpikir cepat dan tenang saat menghadapi situasi tak terduga",
+        "Presentasi ide desain kepada klien secara jelas dan menarik"
       ],
-      "liveUrl": "https://dribbble.com"
     },
     {
-      "identifikasi": "northline-studio",
-      "judul": "Northline Studio",
-      "kategori": "Brand & Website Design",
+      "identifikasi": "Soft skill",
+      "judul": "Berorganisasi",
+      "kategori": "Komunikasi",
       "gambar": "https://scontent-cgk2-1.cdninstagram.com/v/t51.2885-19/463025974_1887844431698473_8218831356201046791_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=GDY3mRspGr4I-LQGAAeTNL_SJw9ybkULAAAB0j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=7HIN3u07ffQQ7kNvwG8YX70&_nc_oc=Adr6HlCWgqymnjljMOlp9_w0OkCP818EDGA4jLApxVK2UjNvi5rqIlSlEF6zewjfxe4&_nc_zt=24&_nc_ht=scontent-cgk2-1.cdninstagram.com&_nc_ss=7bbaf&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQW7tE7KKuqWf9AA23LMY7pTkMeVDxAvyKluXEJ_XfhK3w&oe=6B1DE8E4",
-      "overview": "Minimalist digital showroom for a bespoke furniture and interior architecture practice, showcasing craftsmanship at full scale.",
+      "overview": "Pengalaman mengoordinasi tim dan program, membawa struktur, tanggung jawab, dan kolaborasi ke setiap proyek yang saya ikuti.",
       "deliverables": [
-        "Brand identity refresh, grid system, and editorial lookbook layout",
-        "High-resolution project archive with quiet filtering transitions",
-        "Framer production site with CMS-backed case study templates"
+        "Merencanakan dan mengoordinasi acara serta program tim",
+        "Berkolaborasi lintas peran untuk mencapai tujuan dan tenggat bersama",
+        "Manajemen waktu dan tanggung jawab di bawah tenggat nyata"
       ],
-      "liveUrl": "https://dribbble.com"
     }
   ]
 }
