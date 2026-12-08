@@ -134,7 +134,7 @@ const portfolios = [
       { title: "Microsoft Certified: Power BI Data Analyst Associate (Prep)", detail: "Data Modeling, DAX, & Row-Level Security", year: "2025", highlight: true },
       { title: "Belajar Analisis Data dengan Python", detail: "Dicoding Indonesia — Pandas, Matplotlib, Streamlit", year: "2024", highlight: false }
     ],
-    email: "raka.pratama@analytics-demo.example",
+    email: "taufikalwan47@gmail.com",
     linkedinLabel: "linkedin.com/in/taufikalwan-data",
     linkedinUrl: "https://linkedin.com",
     githubLabel: "github.com/taufikalwan-analytics",

@@ -148,7 +148,7 @@ function showToast(message) {
 }
 
 copyEmailBtn?.addEventListener("click", async () => {
-  const email = copyEmailBtn.dataset.email || "raka.pratama@analytics-demo.example";
+  const email = copyEmailBtn.dataset.email || "taufikalwan47@gmail.com";
   try {
     await navigator.clipboard.writeText(email);
   } catch {
