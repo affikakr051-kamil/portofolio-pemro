@@ -1,0 +1,71 @@
+{
+  "versi": "1.0",
+  "deskripsi": "Konfigurasi proyek untuk Portofolio 1 gaya LinkedIn corporate",
+  "proyek": [
+    {
+      "identifikasi": "prj001",
+      "kategori": "E-Commerce, Retention Analytics",
+      "judul": "Segmentasi Pelanggan RFM & Prediksi Churn",
+      "metrik": "Dataset Publik (180K+ Transaksi)",
+      "ringkasan": "Mengidentifikasi pelanggan berisiko churn menggunakan SQL dan Python untuk merancang strategi retensi berbasis segmen.",
+      "alatDigunakan": ["SQL", "Python", "Pandas", "Tableau"],
+      "masalah": "Tim marketing membutuhkan pemetaan pelanggan yang akurat agar kampanye retensi difokuskan pada segmen bernilai tinggi yang mulai jarang bertransaksi.",
+      "metodologi": "Mengekstrak data transaksi menggunakan PostgreSQL (CTE & Window Functions), membersihkan anomali retur di Python (Pandas), lalu menghitung skor RFM dan K-Means Clustering.",
+      "kesimpulan": "Membagi basis pelanggan menjadi 5 segmen utama: Champions, Loyal, Potential, At-Risk, dan Hibernating. Mengidentifikasi jeda antar-pembelian sebagai indikator dini risiko penurunan retensi. Merancang dashboard Tableau interaktif untuk memantau pergerakan segmen tiap bulan.",
+      "linkGitHub": "https://github.com/rakapratama-analytics/ecommerce-rfm-segmentation",
+      "linkDashboard": "https://public.tableau.com"
+    },
+    {
+      "identifikasi": "prj002",
+      "kategori": "Supply Chain, Operations BI",
+      "judul": "Optimasi Stok & Lead Time Gudang Regional",
+      "metrik": "Model ABC-XYZ & Power BI",
+      "ringkasan": "Dashboard Power BI dan pemodelan reorder point untuk memantau risiko stockout SKU prioritas di 4 gudang.",
+      "alatDigunakan": ["Power BI", "DAX", "Excel", "SQL"],
+      "masalah": "Gudang regional perlu visibilitas lebih baik terhadap SKU cepat habis saat musim puncak dan SKU yang menumpuk terlalu lama.",
+      "metodologi": "Menggabungkan data persediaan dan log pengiriman di Power Query & SQL, lalu merancang klasifikasi ABC-XYZ dan Safety Stock dinamis dengan DAX Measures.",
+      "kesimpulan": "Memisahkan SKU berdasarkan kontribusi nilai (ABC) dan stabilitas permintaan (XYZ). Menyoroti variabilitas lead time pemasok sebagai pemicu utama keterlambatan pemenuhan. Menyediakan tampilan peringatan dini stok menipis bagi tim operasional.",
+      "linkGitHub": "https://github.com/rakapratama-analytics/supply-chain-inventory-bi",
+      "linkDashboard": "https://app.powerbi.com"
+    },
+    {
+      "identifikasi": "prj003",
+      "kategori": "Product Analytics, Growth",
+      "judul": "Analisis Funnel & Uji A/B Onboarding SaaS",
+      "metrik": "Uji Hipotesis Z-Test (Python)",
+      "ringkasan": "Evaluasi drop-off pada alur registrasi aplikasi SaaS dan pengujian statistik A/B testing untuk aktivasi pengguna baru.",
+      "alatDigunakan": ["Python", "SciPy", "BigQuery", "Looker"],
+      "masalah": "Banyak pengguna trial belum menyelesaikan pengaturan awal workspace dalam 24 jam pertama setelah mendaftar.",
+      "metodologi": "Melakukan event-tracking funnel query di BigQuery, dilanjutkan uji proporsi dua sampel (Z-test, alpha 0.05) di Python (SciPy) untuk membandingkan alur onboarding.",
+      "kesimpulan": "Mengidentifikasi langkah verifikasi tim sebagai titik drop-off terbesar di alur registrasi. Mengukur signifikansi statistik antara kelompok kontrol dan varian checklist interaktif. Merangkum metrik aktivasi hari pertama di Looker Studio.",
+      "linkGitHub": "https://github.com/rakapratama-analytics/saas-onboarding-ab-test",
+      "linkDashboard": "https://lookerstudio.google.com"
+    },
+    {
+      "identifikasi": "prj004",
+      "kategori": "Retail Finance, Forecasting",
+      "judul": "Forecasting Penjualan Ritel & Analisis Margin",
+      "metrik": "Model SARIMA & Margin Study",
+      "ringkasan": "Peramalan permintaan bulanan berbasis time-series dan analisis profitabilitas per kategori produk untuk anggaran.",
+      "alatDigunakan": ["Python", "Excel", "Tableau", "SQL"],
+      "masalah": "Tim perencanaan membutuhkan proyeksi penjualan yang mempertimbangkan pola musiman serta kontribusi margin bersih tiap kategori.",
+      "metodologi": "Melakukan dekomposisi musiman dan pemodelan SARIMA di Python pada data historis POS, lalu memvisualisasikan simulasi margin di Tableau & Excel.",
+      "kesimpulan": "Membandingkan akurasi model baseline dan SARIMA menggunakan metrik evaluasi MAPE. Menemukan kategori produk dengan kontribusi margin tertinggi dibanding volume penjualan. Menyusun simulasi skenario bundling produk untuk perencanaan kuartalan.",
+      "linkGitHub": "https://github.com/rakapratama-analytics/retail-sales-forecasting",
+      "linkDashboard": "https://public.tableau.com"
+    },
+    {
+      "identifikasi": "prj005",
+      "kategori": "Data Engineering",
+      "judul": "Pipeline Data Warehouse Modern",
+      "metrik": "Keberhasilan Migrasi 100%",
+      "ringkasan": "Sistem pipeline ETL modern untuk migrasi dan integrasi data dari berbagai sumber ke data warehouse central.",
+      "alatDigunakan": ["Python", "Apache Airflow", "Snowflake", "dbt"],
+      "masalah": "Data tersebar di berbagai sistem legacy dengan ETL manual yang memakan waktu dan rawan error.",
+      "metodologi": "Mendesain pipeline ETL menggunakan Apache Airflow untuk orchestrasi, Snowflake untuk data warehouse, dan dbt untuk transformasi dengan test otomatis.",
+      "kesimpulan": "Migrasi data berhasil 100% tanpa kehilangan integrity. Mengurangi waktu pembuatan laporan harian dari 4 jam menjadi 15 menit. Tim data dapat mengakses data bersih dan terintegrasi untuk analisis real-time.",
+      "linkGitHub": "https://github.com/rakapratama-analytics/data-warehouse-pipeline",
+      "linkDashboard": null
+    }
+  ]
+}

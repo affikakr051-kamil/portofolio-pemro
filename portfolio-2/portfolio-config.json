@@ -1,0 +1,45 @@
+{
+  "versi": "1.0",
+  "deskripsi": "Konfigurasi proyek untuk Portofolio 2 gaya Editorial minimalis",
+  "proyek": [
+    {
+      "identifikasi": "prj001",
+      "judul": "Aurelia Skincare",
+      "kategori": "Website E-Commerce",
+      "gambar": "https://images.unsplash.com/photo-1718490953028-021d352b14fd?auto=format&fit=crop&w=900&q=80",
+      "ringkasan": "Editorial e-commerce flagship for a botanical skincare house, balancing calm product storytelling with a friction-free routine builder.",
+      "hasil_tanggung_jawab": [
+        "Art direction and responsive storefront architecture",
+        "Modular Figma design system with editorial typography tokens",
+        "Custom Webflow build with streamlined mobile checkout flow"
+      ],
+      "linkLive": "https://dribbble.com"
+    },
+    {
+      "identifikasi": "prj002",
+      "judul": "Verdant Wellness",
+      "kategori": "Desain Aplikasi Mobile",
+      "gambar": "https://images.unsplash.com/photo-1741896135705-9dfb73461085?auto=format&fit=crop&w=900&q=80",
+      "ringkasan": "Daily mindfulness and habit-tracking iOS experience crafted to feel unhurried, tactile, and free of notification clutter.",
+      "hasil_tanggung_jawab": [
+        "End-to-end UX research, user flows, and interactive prototypes",
+        "Dark sage and warm ivory theme tokens for low-eye-strain evening use",
+        "Component handoff and motion specifications for iOS engineering"
+      ],
+      "linkLive": "https://dribbble.com"
+    },
+    {
+      "identifikasi": "prj003",
+      "judul": "Northline Studio",
+      "kategori": "Brand & Website Design",
+      "gambar": "https://images.unsplash.com/photo-1766802981215-ee60d6deabf1?auto=format&fit=crop&w=900&q=80",
+      "ringkasan": "Minimalist digital showroom for a bespoke furniture and interior architecture practice, showcasing craftsmanship at full scale.",
+      "hasil_tanggung_jawab": [
+        "Brand identity refresh, grid system, and editorial lookbook layout",
+        "High-resolution project archive with quiet filtering transitions",
+        "Framer production site with CMS-backed case study templates"
+      ],
+      "linkLive": "https://dribbble.com"
+    }
+  ]
+}
