@@ -8,15 +8,21 @@ const loadSelectedProjects = async () => {
     const response = await fetch("./portfolio-config.json");
     if (!response.ok) throw new Error("Failed to fetch config");
     const data = await response.json();
-    selectedProjects = data.proyek.map(project => ({
-      id: project.identifikasi,
-      title: project.judul,
-      category: project.kategori,
-      image: project.gambar,
-      overview: project.overview,
-      deliverables: project.deliverables,
-      liveUrl: project.liveUrl
-    }));
+    const seenIds = new Set();
+    selectedProjects = data.proyek.map((project, index) => {
+      const baseId = project.identifikasi || `project-${index + 1}`;
+      const uniqueId = seenIds.has(baseId) ? `${baseId}-${index + 1}` : baseId;
+      seenIds.add(uniqueId);
+      return {
+        id: uniqueId,
+        title: project.judul,
+        category: project.kategori,
+        image: project.gambar,
+        overview: project.overview,
+        deliverables: project.deliverables || [],
+        liveUrl: project.liveUrl || ""
+      };
+    });
   } catch (error) {
     console.warn("Failed to load portfolio config, falling back to localStorage", error);
     try {
@@ -32,7 +38,9 @@ const loadSelectedProjects = async () => {
 
 window.__portfolioStore = {
   storageKey: PROJECTS_KEY,
-  data: selectedProjects,
+  get data() {
+    return selectedProjects;
+  },
   getActiveId: () => activeProjectId,
   save: () => localStorage.setItem(PROJECTS_KEY, JSON.stringify(selectedProjects)),
   render: () => renderSelectedProjects()
@@ -84,7 +92,16 @@ function openModal(projectId) {
     .map((item) => `<li>${item}</li>`)
     .join("");
 
-  document.getElementById("modal-live-link").href = project.liveUrl;
+  const liveLink = document.getElementById("modal-live-link");
+  if (liveLink) {
+    if (project.liveUrl) {
+      liveLink.href = project.liveUrl;
+      liveLink.style.display = "";
+    } else {
+      liveLink.removeAttribute("href");
+      liveLink.style.display = "none";
+    }
+  }
 
   modal.classList.add("is-open");
   document.body.style.overflow = "hidden";
