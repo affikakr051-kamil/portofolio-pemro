@@ -1,80 +1,84 @@
 # Script Presentasi (10 Menit) — Pembelajaran Pemrograman 1
 **Tema:** Membangun Website Portofolio dari Nol dengan HTML, CSS, dan JavaScript  
-**Pembagian Peran:**
-- **Presenter 1 (UI/UX):** Membahas konsep visual, tata letak (*layout*), warna, tipografi, dan pengalaman pengguna (*user experience*).
-- **Presenter 2 (Programming):** Membahas struktur folder, kode HTML semantik, styling CSS, dan logika interaktif JavaScript.
+**Alur Presentasi (Berurutan, Tidak Bergantian per Bagian):**
+1. **Menit 00:00 – 05:00:** **Presenter 1 (UI/UX)** membawakan seluruh pembahasan desain dari awal hingga selesai.
+2. **Menit 05:00 – 10:00:** **Presenter 2 (Programming)** membawakan seluruh pembahasan kodingan dari awal hingga penutup.
 
 ---
 
-## Ringkasan Pembagian Waktu (Total: 10 Menit)
+## BAGIAN 1: PRESENTASI UI/UX (Menit 00:00 – 05:00)
+*Dibawakan penuh oleh **Presenter 1 (UI/UX)** sampai tuntas.*
 
-| Waktu | Segmen | Fokus Pembahasan |
-|---|---|---|
-| **00:00 – 01:00** | 1. Pembukaan & Konsep Proyek | Tujuan belajar web dari nol & struktur folder |
-| **01:00 – 03:00** | 2. Portal Utama (`index.html`) | Hub ala Linktree, tema Corporate-Minimalist & animasi skeleton |
-| **03:00 – 06:00** | 3. Portofolio 1 (`portfolio-1/`) | Desain profil ala LinkedIn, grid 70/30, array JS & pop-up modal |
-| **06:00 – 09:00** | 4. Portofolio 2 (`portfolio-2/`) | Desain Editorial, CSS tokens, grid responsif & galeri proyek |
-| **09:00 – 10:00** | 5. Kesimpulan & Penutup | Pelajaran utama & penutup |
+### 1.1 Pembukaan & Tujuan Desain (00:00 – 00:45)
+*(Layar: Buka `index.html` Portal Hub)*
 
----
+> "Selamat pagi/siang teman-teman dan Bapak/Ibu dosen. Hari ini kami akan mempresentasikan proyek pembelajaran **Pemrograman 1** kami: membangun dua website portofolio beserta satu halaman portal utama dari nol hanya dengan **HTML, CSS, dan JavaScript**.  
+>  
+> Di bagian pertama ini, saya akan membahas seluruh aspek **UI/UX** dari ketiga halaman tersebut—mulai dari halaman Portal Hub, Portofolio 1, hingga Portofolio 2—sebelum nanti dilanjutkan oleh rekan saya di bagian pemrograman."
 
-## 1. Pembukaan & Konsep Proyek (00:00 – 01:00)
-*(Tampilkan struktur folder proyek di layar)*
+### 1.2 UI/UX Portal Utama — Linktree Hub (00:45 – 02:00)
+*(Layar: Tunjukkan tampilan Light Mode & Dark Mode di `index.html`, lalu arahkan kursor ke kartu)*
 
-- **[UI/UX]:**  
-  "Selamat pagi/siang teman-teman dan Bapak/Ibu dosen. Hari ini kami akan mempresentasikan proyek pembelajaran **Pemrograman 1** kami, yaitu membangun dua website portofolio sekaligus beserta satu halaman portal utama dari nol. Fokus kami adalah membuktikan bahwa hanya dengan fondasi **HTML, CSS, dan JavaScript**, kita bisa membuat tampilan web yang rapi, modern, dan punya karakter desain yang berbeda."
+> "Saat website pertama kali dibuka, pengunjung disambut oleh halaman **Portal Hub** ala Linktree. Secara UX, tujuannya agar pengunjung langsung bisa memilih portofolio siapa yang ingin dilihat tanpa tersesat.  
+>  
+> Untuk gaya visualnya, kami memilih konsep **Corporate-Minimalist**: latar belakang bersih, garis tepi tipis (*hairline border*), dan tipografi **Inter** yang tegas supaya fokus langsung tertuju ke dua kartu profil. Kami juga menambahkan tombol **Light Mode dan Dark Mode** di pojok kanan atas untuk kenyamanan mata. Saat kartu diklik, ada transisi *skeleton loading* singkat sebelum masuk ke halaman portofolio tujuan, sehingga perpindahan terasa halus dan tidak kaku."
 
-- **[Programming]:**  
-  "Dari sisi teknis, kami sengaja memisahkan proyek ini menjadi tiga bagian agar kodenya terstruktur dan mudah dirawat: ada satu file `index.html` utama sebagai pintu masuk, lalu sub-folder `portfolio-1/` dan `portfolio-2/` yang masing-masing punya file `index.html`, `style.css`, dan `script.js` sendiri. Tujuannya supaya kita terbiasa memisahkan struktur, tampilan, dan logika."
+### 1.3 UI/UX Portofolio 1 — Gaya Profil LinkedIn (02:00 – 03:30)
+*(Layar: Klik kartu Raka Pratama, scroll dari Header Card ke Tentang, Unggulan, buka 1 Modal proyek, lalu tunjukkan sidebar kanan)*
 
----
+> "Masuk ke **Portofolio 1** untuk profil **Junior Data Analyst**. Di sini kami meniru tata letak halaman profil **LinkedIn** secara presisi. Alasannya sederhana: rekruter dan HR sudah sangat terbiasa dengan pola LinkedIn, sehingga mereka bisa langsung menemukan informasi penting dalam hitungan detik.  
+>  
+> Palet warnanya memakai abu-abu hangat `#F4F2EE`, kartu putih `#FFFFFF`, dan aksen biru khas LinkedIn `#0A66C2`. Di bagian atas ada *cover banner* dan foto profil bulat yang menumpuk (*overlapping*), tombol kapsul, serta kotak status `#OpenToWork`.  
+>  
+> Di bawahnya, kami pakai **layout 2 kolom (70% utama, 30% sidebar)**: sisi kiri berisi Tentang, 4 Proyek Unggulan dalam grid 2x2 yang bisa diklik untuk membuka **Pop-Up Modal** studi kasus, Pengalaman, Sertifikasi, dan Keahlian. Sisi kanan berisi Kontak cepat, Bahasa, dan kartu rekomendasi untuk berpindah ke Portofolio 2."
 
-## 2. Halaman Portal Utama — Linktree Hub (01:00 – 03:00)
-*(Buka `index.html` di browser, tunjukkan mode Light & Dark, lalu klik salah satu kartu untuk demo skeleton)*
+### 1.4 UI/UX Portofolio 2 — Gaya Editorial Minimalis (03:30 – 05:00)
+*(Layar: Klik "Lihat Profil" Maria Luné di sidebar, scroll dari Hero ke Selected Projects, About, dan Process)*
 
-- **[UI/UX]:**  
-  "Saat website dibuka, pengunjung tidak langsung bingung mau lihat karya siapa, karena mereka disambut halaman **Portfolio Hub** ala Linktree. Untuk desainnya, kami memilih gaya **Corporate-Minimalist**—latar bersih, garis tepi tipis, dan hirarki teks yang jelas supaya fokus pengunjung langsung tertuju ke dua kartu profil. Kami juga menyediakan tombol **Dark Mode / Light Mode** di pojok kanan atas untuk kenyamanan mata."
-
-- **[Programming]:**  
-  "Halaman utama ini ditulis dalam satu file `index.html` menggunakan **HTML5 semantik** (`<header>`, `<main>`, `<section>`, `<footer>`) dan **Tailwind CSS via CDN** untuk layout grid 2 kolom yang otomatis turun jadi 1 kolom di HP.  
-  Untuk temanya, kami pakai **CSS Variables (`:root`)** dan class `.dark-mode` yang statusnya disimpan di `localStorage`, jadi pilihan tema pengguna tetap diingat.  
-  Yang menarik, saat kartu diklik, kami menambahkan **animasi Framer-style skeleton**: JavaScript menahan perpindahan halaman selama sekitar `420ms` sambil menampilkan efek *shimmer* (`transform: translateX`) sebelum mengarahkan langsung ke `./portfolio-1/index.html` atau `./portfolio-2/index.html`."
-
----
-
-## 3. Portofolio 1 — Gaya Profil LinkedIn (03:00 – 06:00)
-*(Klik kartu Raka Pratama, scroll dari Header Card ke Tentang, Unggulan, klik salah satu proyek untuk buka Modal, lalu tunjukkan tombol Salin Email)*
-
-- **[UI/UX]:**  
-  "Website pertama adalah portofolio **Junior Data Analyst** yang tata letaknya meniru halaman profil **LinkedIn** secara presisi. Kenapa LinkedIn? Karena rekruter sudah sangat familiar dengan polanya.  
-  Kami memakai warna latar abu-abu hangat `#F4F2EE`, kartu putih dengan sudut membulat, serta biru khas LinkedIn `#0A66C2`. Di atas ada *cover banner* dan foto profil bulat yang menumpuk (*overlapping*), lengkap dengan kotak status `#OpenToWork`. Di bawahnya dibagi menjadi **layout 2 kolom**: 70% kolom utama untuk Tentang, 4 Proyek Unggulan, Pengalaman, dan Keahlian; lalu 30% sidebar kanan untuk Kontak, Bahasa, dan tautan ke profil rekan."
-
-- **[Programming]:**  
-  "Pada `portfolio-1/`, kami memisahkan kode menjadi 3 file:
-  1. `index.html` untuk kerangka kartu dan grid `7fr : 3fr`.
-  2. `style.css` untuk mengatur `z-index` foto profil agar berada di atas *cover banner*, garis pemisah antar daftar, serta animasi transisi modal.
-  3. `script.js` tempat kami menyimpan **4 studi kasus proyek** dalam bentuk **Array of Objects**. Jadi daripada menulis HTML kartu proyek berulang-ulang, JavaScript melakukan `.map()` untuk merender grid 2x2 secara otomatis. Saat tombol *'Lihat Detail Studi Kasus'* diklik, modal akan terbuka dan datanya diisi dinamis sesuai ID proyek yang diklik. Ada juga fitur **Salin Email** menggunakan `navigator.clipboard.writeText()` yang memunculkan notifikasi *toast* di pojok kanan bawah."
+> "Terakhir dari sisi UI/UX adalah **Portofolio 2** untuk profil **Web & Product Designer**. Desainnya kami buat kontras 180 derajat dari Portofolio 1: menggunakan gaya **Editorial Minimalis**.  
+>  
+> Palet warnanya memakai gading hangat (*warm ivory*), hijau *olive-sage*, dan aksen emas lembut. Tipografinya memadukan font *serif* klasik (`Cormorant Garamond`) untuk judul besar dan *sans-serif* (`Plus Jakarta Sans`) untuk teks bacaan agar terasa seperti majalah desain. Ciri khasnya ada pada bingkai foto lengkung (*arch frame*), pita kemampuan *olive-sage*, 3 kartu proyek berfoto penuh, dan alur kerja 5 langkah dari *Discover* sampai *Deliver*.  
+>  
+> Sekian pembahasan UI/UX dari saya. Selanjutnya, penjelasan teknis dan kodingannya akan dibawakan oleh rekan saya."
 
 ---
 
-## 4. Portofolio 2 — Gaya Editorial Minimalis (06:00 – 09:00)
-*(Klik tautan "Lihat Profil" Maria Luné di sidebar atau kembali ke Hub lalu buka `portfolio-2/index.html`)*
+## BAGIAN 2: PRESENTASI PROGRAMMING (Menit 05:00 – 10:00)
+*Dibawakan penuh oleh **Presenter 2 (Programming)** sampai selesai.*
 
-- **[UI/UX]:**  
-  "Berbeda 180 derajat dari Portofolio 1 yang sangat korporat, website kedua ini adalah portofolio **Web & Product Designer** dengan pendekatan **Editorial Minimalis**.  
-  Palet warnanya memakai gading hangat (*warm ivory*), hijau *olive-sage*, dan aksen emas lembut. Tipografinya memadukan font *serif* klasik (`Cormorant Garamond`) untuk judul besar dan *sans-serif* (`Plus Jakarta Sans`) untuk teks bacaan. Ciri khas utamanya adalah bingkai foto berbentuk lengkungan (*arch frame*), pita kemampuan berwarna *olive-sage*, kartu proyek dengan gambar penuh, dan bagian proses desain 5 langkah (*Discover* sampai *Deliver*)."
+### 2.1 Struktur Folder & Arsitektur Proyek (05:00 – 05:45)
+*(Layar: Tampilkan struktur folder di editor / VS Code)*
 
-- **[Programming]:**  
-  "Di `portfolio-2/`, struktur CSS-nya kami buat lebih modular dengan memisahkan `tokens.css` (khusus variabel warna dan font) dan `base.css` (reset layout & aksesibilitas seperti `:focus-visible` dan `prefers-reduced-motion`).  
-  Untuk grid proyek 3 kolom, kami memakai CSS Grid dengan `minmax(0, 1fr)` agar gambar tidak melebar keluar layar di ukuran kecil. Sama seperti Portofolio 1, daftar proyek di `portfolio-2/script.js` juga disimpan dalam *array* dan memiliki *pop-up modal* interaktif untuk menampilkan ringkasan serta *deliverables* proyek."
+> "Terima kasih. Sekarang kita masuk ke bagian **Programming**.  
+>  
+> Agar proyek mudah dikelola, kami memisahkan struktur folder menjadi tiga bagian: `index.html` di folder utama sebagai Portal Hub, lalu folder `portfolio-1/` dan `portfolio-2/` yang masing-masing berdiri sendiri dengan file `index.html`, `style.css`, dan `script.js`. Pemisahan ini membuat kita bisa menerapkan tema yang sangat berbeda di setiap portofolio tanpa saling bentrok."
 
----
+### 2.2 Kodingan Portal Utama — `index.html` (05:45 – 07:00)
+*(Layar: Tunjukkan bagian `<style>` tokens, `.dark-mode`, dan `<script>` skeleton di `index.html`)*
 
-## 5. Kesimpulan & Penutup (09:00 – 10:00)
+> "Halaman Portal Hub kami bangun dalam **satu file tunggal `index.html`** memakai **HTML5 semantik** (`<header>`, `<main>`, `<section>`, `<footer>`) dan **Tailwind CSS via CDN** untuk membuat grid 2 kolom di desktop yang otomatis menjadi 1 kolom di mobile.  
+>  
+> Untuk fitur **Light & Dark Mode**, seluruh warna disimpan dalam **CSS Variables (`:root`)** dan ditimpa oleh class `html.dark-mode`. Pilihan pengguna disimpan di `localStorage`, jadi saat halaman di-refresh, temanya tidak berubah.  
+>  
+> Untuk **animasi Framer-style skeleton**, JavaScript mencegat event `click` pada kartu portofolio, mengaktifkan overlay skeleton dengan animasi `transform: translateX()` selama `420ms`, lalu mengarahkan browser ke `./portfolio-1/index.html` atau `./portfolio-2/index.html`."
 
-- **[UI/UX]:**  
-  "Dari proyek ini, kami belajar bahwa desain web yang baik tidak selalu harus rumit—yang terpenting adalah **konsistensi warna, tipografi, dan tata letak** yang sesuai dengan target audiensnya, baik itu gaya korporat LinkedIn maupun gaya editorial."
+### 2.3 Kodingan Portofolio 1 — `portfolio-1/` (07:00 – 08:30)
+*(Layar: Tunjukkan `portfolio-1/style.css` bagian banner/avatar, dan `portfolio-1/script.js` bagian array `projects` & modal)*
 
-- **[Programming]:**  
-  "Dan dari sisi pemrograman, membangun proyek ini dari nol melatih kami memahami hubungan antara **HTML semantik** sebagai kerangka, **CSS Grid/Flexbox & Variables** untuk tampilan responsif, serta **JavaScript DOM & Array of Objects** untuk membuat halaman yang hidup dan interaktif.  
-  Sekian presentasi dari kami, terima kasih atas perhatiannya. Jika ada pertanyaan, kami persilakan."
+> "Di `portfolio-1/`, kami memisahkan struktur, gaya, dan logika ke 3 file:
+> 1. Di `index.html`, layout 2 kolom dibuat dengan CSS Grid `lg:grid-cols-[minmax(0,7fr)_minmax(0,3fr)]` agar proporsi 70/30 terjaga di desktop dan menumpuk rapi di HP.
+> 2. Di `style.css`, kami menggunakan `position: relative` dan `z-index: 10` pada `.li-avatar-wrap` dengan `margin-top: -76px` supaya foto profil bulat menumpuk rapi di atas *cover banner* tanpa tertutup gambar latar.
+> 3. Di `script.js`, data **4 studi kasus proyek** disimpan dalam **Array of Objects**. JavaScript merender kartu-kartu proyek menggunakan `.map()`, lalu saat tombol diklik, fungsi `openProjectModal()` mengisi isi modal secara dinamis berdasarkan `id` proyek. Kami juga memakai `navigator.clipboard.writeText()` untuk fitur **Salin Email** disertai notifikasi *toast*."
+
+### 2.4 Kodingan Portofolio 2 — `portfolio-2/` (08:30 – 09:30)
+*(Layar: Tunjukkan `portfolio-2/tokens.css`, `base.css`, dan `script.js`)*
+
+> "Pada `portfolio-2/`, struktur CSS-nya kami pecah lebih modular: `tokens.css` khusus untuk variabel warna, font, dan radius lengkung (`border-radius: 9999px 9999px 0 0` untuk bingkai *arch*), sementara `base.css` menangani reset CSS, `overflow-x: clip` agar tidak ada scroll samping, serta dukungan aksesibilitas `:focus-visible` dan `prefers-reduced-motion`.  
+>  
+> Sama seperti Portofolio 1, `portfolio-2/script.js` juga menggunakan *array of objects* untuk merender 3 kartu proyek unggulan dan menghubungkannya ke *pop-up modal* detail proyek."
+
+### 2.5 Kesimpulan & Penutup (09:30 – 10:00)
+
+> "Sebagai penutup, dari pembelajaran Pemrograman 1 ini kami memahami bahwa hanya dengan **HTML semantik, CSS Variables/Grid, dan Vanilla JavaScript (DOM & Array of Objects)**, kita sudah bisa membangun website yang responsif, interaktif, dan memiliki identitas desain yang kuat.  
+>  
+> Sekian presentasi dari kelompok kami. Terima kasih atas perhatiannya, jika ada pertanyaan kami persilakan."
