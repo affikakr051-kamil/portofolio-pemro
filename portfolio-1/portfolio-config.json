@@ -1,6 +1,25 @@
 {
-  "versi": "1.0",
-  "deskripsi": "Konfigurasi proyek untuk Portofolio 1 gaya LinkedIn corporate",
+  "versi": "2.0",
+  "deskripsi": "Konfigurasi lengkap portofolio 1 gaya LinkedIn corporate - semua isi konten termasuk profil, proyek, dan detail",
+  "profil": {
+    "nama": "Raka Pratama",
+    "headline": "Junior Data Analyst | SQL, Python, Tableau, Excel",
+    "lokasi": "Jakarta, Indonesia",
+    "statusOpenToWork": true,
+    "posisiTarget": ["Junior Data Analyst", "Business Intelligence Analyst"],
+    "email": "raka.pratama@analytics-demo.example",
+    "linkedin": "https://linkedin.com",
+    "github": "https://github.com",
+    "kaggle": "https://kaggle.com",
+    "tableau": "https://public.tableau.com",
+    "avatar": "https://images.unsplash.com/photo-1600486913747-55e5470d6f40?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    "coverBanner": "https://images.unsplash.com/photo-1695429994385-fab50c7744b3?auto=format&fit=crop&w=1400&q=80",
+    "bio": "Lulusan Statistika yang berfokus pada pengolahan data, pemodelan query SQL, analisis eksploratif dengan Python, serta perancangan dashboard interaktif di Tableau dan Power BI. Terbiasa menerjemahkan dataset kompleks menjadi temuan bisnis yang terstruktur dan mudah dipahami oleh tim produk maupun manajemen.",
+    "sosmed": {
+      "instagram": "https://instagram.com",
+      "twitter": "https://twitter.com"
+    }
+  },
   "proyek": [
     {
       "identifikasi": "prj001",
@@ -61,7 +80,7 @@
       "metrik": "Keberhasilan Migrasi 100%",
       "ringkasan": "Sistem pipeline ETL modern untuk migrasi dan integrasi data dari berbagai sumber ke data warehouse central.",
       "alatDigunakan": ["Python", "Apache Airflow", "Snowflake", "dbt"],
-      "masalah": "Data tersebar di berbagai sistem legacy dengan ETL manual yang memakan waktu dan rawan error.",
+      "masalah": "Data tersebar di berbagai sistem legacy dengan ETL manual yang memakan waktu dan ravan error.",
       "metodologi": "Mendesain pipeline ETL menggunakan Apache Airflow untuk orchestrasi, Snowflake untuk data warehouse, dan dbt untuk transformasi dengan test otomatis.",
       "kesimpulan": "Migrasi data berhasil 100% tanpa kehilangan integrity. Mengurangi waktu pembuatan laporan harian dari 4 jam menjadi 15 menit. Tim data dapat mengakses data bersih dan terintegrasi untuk analisis real-time.",
       "linkGitHub": "https://github.com/rakapratama-analytics/data-warehouse-pipeline",

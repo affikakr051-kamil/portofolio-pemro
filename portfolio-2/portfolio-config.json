@@ -1,6 +1,19 @@
 {
-  "versi": "1.0",
-  "deskripsi": "Konfigurasi proyek untuk Portofolio 2 gaya Editorial minimalis",
+  "versi": "2.0",
+  "deskripsi": "Konfigurasi lengkap portofolio 2 gaya Editorial minimalis - semua isi konten termasuk profil, proyek, dan detail",
+  "profil": {
+    "nama": "Maria Luné",
+    "role": "Web & Product Designer",
+    "summary": "I craft strategic, calm, and purposeful digital experiences that connect thoughtful brands with their audience.",
+    "gambarProfil": "https://images.unsplash.com/photo-1563972566415-fe4a3b33089a?auto=format&fit=crop&w=900&q=80",
+    "lokasi": "Barcelona, Spain",
+    "email": "hello@marialune.example",
+    "linkedin": "https://linkedin.com",
+    "instagram": "https://instagram.com",
+    "dribbble": "https://dribbble.com",
+    "pinterest": "https://pinterest.com",
+    "portofolio2Url": "https://marialune.example"
+  },
   "proyek": [
     {
       "identifikasi": "prj001",
