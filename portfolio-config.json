@@ -1,0 +1,102 @@
+{
+  "konfigurasiPortofolio": {
+    "versi": "1.0",
+    "deskripsi": "Konfigurasi konten portofolio untuk gaya LinkedIn corporate dan Editorial minimalis",
+    "proyekPortfolio1": [
+      {
+        "identifikasi": "prj001",
+        "kategori": "Pengembangan Aplikasi Web",
+        "judul": "Aplikasi Manajemen Proyek",
+        "metrik": "30% peningkatan efisiensi koordinasi",
+        "ringkasan": "Aplikasi web berbasis tim untuk melacak progres dan tanggung jawab proyek.",
+        "alatDigunakan": ["React", "Node.js", "Express", "MongoDB"],
+        "masalah": "Keterlambatan laporan progres tim",
+        "metodologi": "Scrum dan Git Flow",
+        "kesimpulan": "Terap penggunaan metodologi agil berhasil mengurangi waktu laporan 50%",
+        "linkGitHub": "https://github.com/bradley/project-management-app",
+        "linkDashboard": null
+      },
+      {
+        "identifikasi": "prj002",
+        "kategori": "Desain Antarmuka",
+        "judul": "Desain Sistem Dashboard",
+        "metrik": "95% kepuasan pengguna",
+        "ringkasan": "Desain dashboard intuitif untuk visualisasi data bisnis.",
+        "alatDigunakan": ["Figma", "Adobe XD", "Sketch"],
+        "masalah": "Data terlalu kompleks untuk ditampilkannya",
+        "metodologi": "Desain berpusat pengguna (UCD)",
+        "kesimpulan": "Desain yang sederhana meningkatkan engagement pengguna",
+        "linkGitHub": "https://github.com/bradley/dashboard-design",
+        "linkDashboard": null
+      },
+      {
+        "identifikasi": "prj003",
+        "kategori": "Pengembangan Mobile",
+        "judul": "Aplikasi Pembelajaran Bahasa",
+        "metrik": "10.000 unduhan dalam 1 bulan",
+        "ringkasan": "Aplikasi mobile untuk belajar bahasa asing melalui gamifikasi.",
+        "alatDigunakan": ["Flutter", "Firebase", "Redux"],
+        "masalah": "Low retention rate pada pengguna awal",
+        "metodologi": "Pengembangan iteratif dengan feedback pengguna",
+        "kesimpulan": "Gamifikasi signifikan meningkatkan retained pengguna",
+        "linkGitHub": "https://github.com/bradley/language-learning-app",
+        "linkDashboard": "https://analytics.example.com/language-app"
+      },
+      {
+        "identifikasi": "prj004",
+        "kategori": "Analisis Data",
+        "judul": "Visualisasi Data Keuangan",
+        "metrik": "20 dashboard terintegrasi",
+        "ringkasan": "Panel kontrol untuk melacak metrik keuangan real-time.",
+        "alatDigunakan": ["Power BI", "Python", "D3.js"],
+        "masalah": "Data tersebar di berbagai sumber",
+        "metodologi": "ETL pipeline dan data modeling",
+        "kesimpulan": "Integrasi menyederhanakan proses reporting keuangan",
+        "linkGitHub": "https://github.com/bradley/financial-visualization",
+        "linkDashboard": "https://powerbi.example.com/finance"
+      },
+      {
+        "identifikasi": "prj005",
+        "kategori": "Sistem CI/CD",
+        "judul": "Pipeline Build Automated",
+        "metrik": "Waktu deploy 80% lebih cepat",
+        "ringkasan": "Sistem CI/CD otomatis untuk deploy aplikasi dengan lancar.",
+        "alatDigunakan": ["GitHub Actions", "Docker", "Kubernetes"],
+        "masalah": "Deploy manual memakan waktu dan miring",
+        "metodologi": "Infrastructure as Code dan container orchestration",
+        "kesimpulan": "Automatasi mengurangi error dan meningkatkan kecepatan rilis",
+        "linkGitHub": "https://github.com/bradley/ci-cd-pipeline",
+        "linkDashboard": "https://github.com/bradley/ci-cd/pipelines"
+      }
+    ],
+    "proyekPortfolio2": [
+      {
+        "identifikasi": "prj001",
+        "judul": "Artikel Mingguan: Teknologi Terkini",
+        "kategori": "Penulisan",
+        "gambar": "/images/portofolio/artikel1.jpg",
+        "ringkasan": "Ringkasan artikel mingguan tentang perkembangan terbaru dalam industri teknologi.",
+        "hasil_tanggung_jawab": ["Desain layout artikel", "Teks lengkap", "Gambar ilustratif", "Publish ke platform"],
+        "linkLive": "https://medium.com/@bradley/teknologi-terkini"
+      },
+      {
+        "identifikasi": "prj002",
+        "judul": "Foto Essay: Wisata Kota",
+        "kategori": "Fotografi",
+        "gambar": "/images/portofolio/foto-essay.jpg",
+        "ringkasan": "Seri foto essay mengkaji arsitektur unik di berbagai kota dunia.",
+        "hasil_tanggung_jawab": ["Foto hasil shooting", "Edit foto", "Teks deskripsi", "Galerii online"],
+        "linkLive": "https://www.behance.net/bradley/foto-essay"
+      },
+      {
+        "identifikasi": "prj003",
+        "judul": "Ebook Panduan Desain",
+        "kategori": "E-book",
+        "gambar": "/images/portofolio/ebook-desain.jpg",
+        "ringkasan": "E-book panduan desain grafis untuk pemula.",
+        "hasil_tanggung_jawab": ["Isi e-book", "Tata letak halaman", "Grafis cover", "Distribusi PDF"],
+        "linkLive": "https://bradley.github.io/desain-panduan/"
+      }
+    ]
+  }
+}
