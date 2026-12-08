@@ -6,21 +6,21 @@
 
 const portfolios = [
   {
-    id: "taufik-alwan",
-    shortName: "Taufik",
-    name: "Taufik Alawan",
+    id: "Taufik Alwan",
+    shortName: "Raka",
+    name: "Taufik Alwan",
     role: "Junior Data Analyst",
-    location: "Bandung, Indonesia",
-    education: "S1 Data Science",
+    location: "Jakarta, Indonesia",
+    education: "S1 Statistika",
     focus: "BI & Product Analytics",
-    availability: "Hybrid",
+    availability: "Full-time / Hybrid",
     heroHeadline: `Data <span class="ink-blue">Portfolio</span>`,
     heroSubtitle:
       "Mengolah data mentah menjadi insight bisnis yang terukur, visualisasi interaktif, dan rekomendasi strategis berbasis SQL, Python, dan BI.",
     heroImage:
       "https://images.unsplash.com/photo-1695429994385-fab50c7744b3?auto=format&fit=crop&w=1000&q=80",
     profileImage:
-      "https://scontent-cgk2-2.cdninstagram.com/v/t51.82787-19/580510713_18349029622203049_8012829522313356135_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GPnjmSKpwppgWDBBAGcjQCv-STNvbmNDAQAB0j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=ZjB3QhSb4GoQ7kNvwFiplhB&_nc_oc=AdojYBbDAb5jep_rYOroE0rehT60e8iu6DvO-vQRiZNdVpVJb2Pvl_P3EN9DhHRRZPY&_nc_zt=24&_nc_ht=scontent-cgk2-2.cdninstagram.com&_nc_gid=KE1bD3lbFSxzUxpu9zt50w&_nc_ss=7bbaf&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWcIwrxYB2YmhCLJAVUEKSGhSwzG4THTdhNzboWyJ7JCQ&oe=6B1DED5E",
+      "https://images.unsplash.com/photo-1600486913747-55e5470d6f40?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     focusNote: "SQL, Python, Tableau, Power BI",
     heroKpis: [
       { label: "Query & ETL", value: "SQL", sub: "PostgreSQL & BigQuery" },
@@ -55,7 +55,7 @@ const portfolios = [
           "Mengidentifikasi jeda antar-pembelian sebagai indikator awal risiko penurunan retensi.",
           "Menyusun rekomendasi kampanye terpersonalisasi per segmen di dashboard Tableau."
         ],
-        githubUrl: "https://github.com/rakapratama-analytics/ecommerce-rfm-segmentation",
+        githubUrl: "https://github.com/taufikalwan-analytics/ecommerce-rfm-segmentation",
         dashboardUrl: "https://public.tableau.com"
       },
       {
@@ -73,7 +73,7 @@ const portfolios = [
           "Menyoroti variabilitas lead time pemasok sebagai pemicu utama keterlambatan pemenuhan.",
           "Menyediakan tampilan peringatan dini stok menipis untuk tim operasional."
         ],
-        githubUrl: "https://github.com/rakapratama-analytics/supply-chain-inventory-bi",
+        githubUrl: "https://github.com/taufikalwan-analytics/supply-chain-inventory-bi",
         dashboardUrl: "https://app.powerbi.com"
       },
       {
@@ -91,7 +91,7 @@ const portfolios = [
           "Mengukur signifikansi statistik antara kelompok kontrol dan varian checklist interaktif.",
           "Merangkum metrik aktivasi hari pertama dan retensi lanjutan di Looker Studio."
         ],
-        githubUrl: "https://github.com/rakapratama-analytics/saas-onboarding-ab-test",
+        githubUrl: "https://github.com/taufikalwan-analytics/saas-onboarding-ab-test",
         dashboardUrl: "https://lookerstudio.google.com"
       },
       {
@@ -109,7 +109,7 @@ const portfolios = [
           "Menemukan kategori produk dengan kontribusi margin tertinggi dibanding volume penjualan.",
           "Menyusun simulasi skenario bundling produk untuk perencanaan kuartalan."
         ],
-        githubUrl: "https://github.com/rakapratama-analytics/retail-sales-forecasting",
+        githubUrl: "https://github.com/taufikalwan-analytics/retail-sales-forecasting",
         dashboardUrl: "https://public.tableau.com"
       }
     ],
@@ -135,9 +135,9 @@ const portfolios = [
       { title: "Belajar Analisis Data dengan Python", detail: "Dicoding Indonesia — Pandas, Matplotlib, Streamlit", year: "2024", highlight: false }
     ],
     email: "raka.pratama@analytics-demo.example",
-    linkedinLabel: "linkedin.com/in/rakapratama-data",
+    linkedinLabel: "linkedin.com/in/taufikalwan-data",
     linkedinUrl: "https://linkedin.com",
-    githubLabel: "github.com/rakapratama-analytics",
+    githubLabel: "github.com/taufikalwan-analytics",
     githubUrl: "https://github.com"
   },
   {

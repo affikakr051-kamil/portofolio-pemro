@@ -50,7 +50,7 @@ Buka file `index.html` di folder utama:
 
 ### 3. Mengubah Portofolio 2 (`portfolio-2/` — Gaya Editorial)
 1. **Profil, Tentang, Proses Desain & Kontak (`portfolio-2/index.html`):**
-   - Edit nama (`Maria Luné`), peran, deskripsi hero, daftar tools, 5 langkah proses desain, serta email & tautan sosial media di `<footer>`.
+   - Edit nama (`Affika Kamilia Rosyida`), peran, deskripsi hero, daftar tools, 5 langkah proses desain, serta email & tautan sosial media di `<footer>`.
    - Ganti foto potret arch pada hero dan foto interior pada bagian *About Me* melalui atribut `src="..."`.
 2. **Proyek Pilihan & Modal (`portfolio-2/script.js`):**
    - Edit array `const selectedProjects = [ ... ]` untuk mengubah judul, kategori, gambar, ringkasan, daftar *deliverables*, dan tautan *live showcase*.

@@ -33,7 +33,7 @@
 > Di bawahnya, kami pakai **layout 2 kolom (70% utama, 30% sidebar)**: sisi kiri berisi Tentang, 4 Proyek Unggulan dalam grid 2x2 yang bisa diklik untuk membuka **Pop-Up Modal** studi kasus, Pengalaman, Sertifikasi, dan Keahlian. Sisi kanan berisi Kontak cepat, Bahasa, dan kartu rekomendasi untuk berpindah ke Portofolio 2."
 
 ### 1.4 UI/UX Portofolio 2 — Gaya Editorial Minimalis (03:30 – 05:00)
-*(Layar: Klik "Lihat Profil" Maria Luné di sidebar, scroll dari Hero ke Selected Projects, About, dan Process)*
+*(Layar: Klik "Lihat Profil" Affika Kamilia Rosyida di sidebar, scroll dari Hero ke Selected Projects, About, dan Process)*
 
 > "Terakhir dari sisi UI/UX adalah **Portofolio 2** untuk profil **Web & Product Designer**. Desainnya kami buat kontras 180 derajat dari Portofolio 1: menggunakan gaya **Editorial Minimalis**.  
 >  

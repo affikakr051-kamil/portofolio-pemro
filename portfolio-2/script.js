@@ -1,59 +1,35 @@
 const PROJECTS_KEY = "portfolio-ui-projects:" + location.pathname.replace(/index\.html$/, "");
-const selectedProjects = (() => {
-  try {
-    const saved = JSON.parse(localStorage.getItem(PROJECTS_KEY) || "null");
-    if (Array.isArray(saved) && saved.length) return saved;
-  } catch {}
-  return [
-  {
-    id: "aurelia-skincare",
-    title: "Aurelia Skincare",
-    category: "E-Commerce Website",
-    image:
-      "https://images.unsplash.com/photo-1718490953028-021d352b14fd?auto=format&fit=crop&w=900&q=80",
-    overview:
-      "Editorial e-commerce flagship for a botanical skincare house, balancing calm product storytelling with a friction-free routine builder.",
-    deliverables: [
-      "Art direction and responsive storefront architecture",
-      "Modular Figma design system with editorial typography tokens",
-      "Custom Webflow build with streamlined mobile checkout flow"
-    ],
-    liveUrl: "https://dribbble.com"
-  },
-  {
-    id: "verdant-wellness",
-    title: "Verdant Wellness",
-    category: "Mobile App Design",
-    image:
-      "https://images.unsplash.com/photo-1741896135705-9dfb73461085?auto=format&fit=crop&w=900&q=80",
-    overview:
-      "Daily mindfulness and habit-tracking iOS experience crafted to feel unhurried, tactile, and free of notification clutter.",
-    deliverables: [
-      "End-to-end UX research, user flows, and interactive prototypes",
-      "Dark sage and warm ivory theme tokens for low-eye-strain evening use",
-      "Component handoff and motion specifications for iOS engineering"
-    ],
-    liveUrl: "https://dribbble.com"
-  },
-  {
-    id: "northline-studio",
-    title: "Northline Studio",
-    category: "Brand & Website Design",
-    image:
-      "https://images.unsplash.com/photo-1766802981215-ee60d6deabf1?auto=format&fit=crop&w=900&q=80",
-    overview:
-      "Minimalist digital showroom for a bespoke furniture and interior architecture practice, showcasing craftsmanship at full scale.",
-    deliverables: [
-      "Brand identity refresh, grid system, and editorial lookbook layout",
-      "High-resolution project archive with quiet filtering transitions",
-      "Framer production site with CMS-backed case study templates"
-    ],
-    liveUrl: "https://dribbble.com"
-  }
-];
-})();
 
+let selectedProjects = [];
 let activeProjectId = null;
+
+const loadSelectedProjects = async () => {
+  try {
+    const response = await fetch("./portfolio-config.json");
+    if (!response.ok) throw new Error("Failed to fetch config");
+    const data = await response.json();
+    selectedProjects = data.proyek.map(project => ({
+      id: project.identifikasi,
+      title: project.judul,
+      category: project.kategori,
+      image: project.gambar,
+      overview: project.overview,
+      deliverables: project.deliverables,
+      liveUrl: project.liveUrl
+    }));
+  } catch (error) {
+    console.warn("Failed to load portfolio config, falling back to localStorage", error);
+    try {
+      const saved = JSON.parse(localStorage.getItem(PROJECTS_KEY) || "null");
+      if (Array.isArray(saved) && saved.length) {
+        selectedProjects = saved;
+      }
+    } catch (e) {
+      console.error("localStorage fallback failed", e)
+    }
+  }
+};
+
 window.__portfolioStore = {
   storageKey: PROJECTS_KEY,
   data: selectedProjects,
@@ -86,8 +62,7 @@ function renderSelectedProjects() {
           </span>
         </div>
       </button>
-    `
-    )
+    `)
     .join("");
 
   projectsGrid.querySelectorAll(".project-card").forEach((card) => {
@@ -104,9 +79,11 @@ function openModal(projectId) {
   document.getElementById("modal-category").textContent = project.category;
   document.getElementById("modal-title").textContent = project.title;
   document.getElementById("modal-overview").textContent = project.overview;
+
   document.getElementById("modal-deliverables").innerHTML = project.deliverables
     .map((item) => `<li>${item}</li>`)
     .join("");
+
   document.getElementById("modal-live-link").href = project.liveUrl;
 
   modal.classList.add("is-open");
@@ -171,4 +148,8 @@ copyCta?.addEventListener("click", async () => {
   }
 });
 
-document.addEventListener("DOMContentLoaded", renderSelectedProjects);
+document.addEventListener("DOMContentLoaded", () => {
+  loadSelectedProjects().then(() => {
+    renderSelectedProjects();
+  });
+});
