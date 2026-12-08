@@ -35,7 +35,7 @@ Buka file `index.html` di folder utama:
 ### 2. Mengubah Portofolio 1 (`portfolio-1/` — Gaya LinkedIn)
 1. **Biodata, Foto, Pengalaman & Kontak (`portfolio-1/index.html`):**
    - **Cover Banner & Foto Profil:** Ganti URL `src="..."` pada `.li-cover-banner img` dan `.li-avatar-wrap img`.
-   - **Nama, Headline, Lokasi:** Edit bagian Header Card (`<h1>Raka Pratama</h1>`, headline, lokasi, dan kotak `#OpenToWork`).
+   - **Nama, Headline, Lokasi:** Edit bagian Header Card (`<h1>Taufik Alwan</h1>`, headline, lokasi, dan kotak `#OpenToWork`).
    - **Tentang, Pengalaman, Lisensi & Sertifikasi, Keahlian:** Edit langsung teks di masing-masing `<section>`.
    - **Informasi Kontak & Rekan (`#contact-card` & Sidebar):** Ganti alamat email pada teks maupun atribut `data-email="..."` di tombol `#copy-email-btn`, serta tautan LinkedIn, GitHub, Kaggle, dan Tableau Public.
 2. **4 Studi Kasus Proyek & Pop-Up Modal (`portfolio-1/script.js`):**

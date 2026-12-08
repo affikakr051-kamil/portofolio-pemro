@@ -24,7 +24,7 @@
 > Untuk gaya visualnya, kami memilih konsep **Corporate-Minimalist**: latar belakang bersih, garis tepi tipis (*hairline border*), dan tipografi **Inter** yang tegas supaya fokus langsung tertuju ke dua kartu profil. Kami juga menambahkan tombol **Light Mode dan Dark Mode** di pojok kanan atas untuk kenyamanan mata. Saat kartu diklik, ada transisi *skeleton loading* singkat sebelum masuk ke halaman portofolio tujuan, sehingga perpindahan terasa halus dan tidak kaku."
 
 ### 1.3 UI/UX Portofolio 1 — Gaya Profil LinkedIn (02:00 – 03:30)
-*(Layar: Klik kartu Raka Pratama, scroll dari Header Card ke Tentang, Unggulan, buka 1 Modal proyek, lalu tunjukkan sidebar kanan)*
+*(Layar: Klik kartu Taufik Alwan, scroll dari Header Card ke Tentang, Unggulan, buka 1 Modal proyek, lalu tunjukkan sidebar kanan)*
 
 > "Masuk ke **Portofolio 1** untuk profil **Junior Data Analyst**. Di sini kami meniru tata letak halaman profil **LinkedIn** secara presisi. Alasannya sederhana: rekruter dan HR sudah sangat terbiasa dengan pola LinkedIn, sehingga mereka bisa langsung menemukan informasi penting dalam hitungan detik.  
 >  
